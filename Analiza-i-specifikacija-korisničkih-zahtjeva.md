@@ -37,6 +37,11 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 ### 1.4. Reference
 
+1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998.
+[Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
+2. Dokument _Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika_
+3. "Zakon o prijevozu u cestovnom prometu", 2022. [Online]. Available: https://www.zakon.hr/z/245/Zakon-o-prijevozu-u-cestovnom-prometu
+
 ### 1.5. Struktura dokumenta
 
 
