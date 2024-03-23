@@ -5,12 +5,16 @@
 
 ### 1.1. Svrha
 
-Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika na području grada Varaždina. Specifikacija zahtjeva izrađena je na temelju korisničkih zahtjeva dostavljenih od strane predstavnika poduzeća Gradski autobusi Varaždin. Ovaj dokument namijenjen je razvojnom timu odgovornom za stvaranje programskog rješenja te predstavnicima poduzeća Gradski autobusi Varaždin. Ovaj dokument ima i svrhu ugovora između naručitelja (predstavnici poduzeća Gradski autobusi Varaždin) i izvođača (razvojnog tima).
+Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika na području grada Varaždina. Specifikacija zahtjeva izrađena je na temelju korisničkih zahtjeva dostavljenih od strane predstavnika poduzeća Gradski autobusi Varaždin. Ovaj dokument namijenjen je razvojnom timu odgovornom za stvaranje softverskog rješenja te predstavnicima poduzeća Gradski autobusi Varaždin. Ovaj dokument ima i svrhu ugovora između naručitelja (predstavnici poduzeća Gradski autobusi Varaždin) i izvođača (razvojnog tima).
 
 Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 830-1998
-Recommended Practice for Software Requirements Specifications.
+_Recommended Practice for Software Requirements Specifications._
 
 ### 1.2. Opseg
+
+Gradski autobusi Varaždin svakodnevno i redovito voze gradskim i prigradskim relacijama. Veliki
+broj putnika se oslanja na gradski prijevoz kako bi na vrijeme stigli na posao, školu, liječniku,
+te kako bi obavili različite obveze u gradu. Softversko rječenje (dalje VGP - _Varaždinski gradski prijevoz_) dodatno će podići razinu kvalitete usluge koju naručitelj nudi. Softverskim rješenjem modernizirat ćemo: **vozila** (prikaz broja putnika u vozilu, prikaz posljednje stanice na kojoj je vozio bilo, očekivano vrijeme dolaska na stanicu na kojoj se putnik nalazi, očitavanje i odobravanje karte uređajem koji će se nalaziti na ulazu u svako vozilo), **stanice** (mogućnost samostalne kupnje karte na električnom kiosku, na kojem je moguć odabir željenog odredišta te prikaz najbrže linije, mogućih presjedanja i odredišne stanice, na stanici će se prikazivati vrijeme dolaska sljedećeg vozila i njegove linije) 
 
 ### 1.3. Definicije, akronimi i skraćenice
 
