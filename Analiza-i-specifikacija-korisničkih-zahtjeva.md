@@ -17,7 +17,7 @@ broj putnika se oslanja na gradski prijevoz kako bi na vrijeme stigli na posao, 
 te kako bi obavili različite obveze u gradu. U skladu s tim, planiramo razviti potpuno novo softversko rješenje, pod nazivom GPVŽ, koje će podići standard usluge koju pruža naručitelj (Gradski autobusi Varaždin).
 
 **Modernizacija vozila:**
-GPVŽ će modernizirati postojeći sustav nadogradnjom vozila. Na sva vrata vozila postavit će se senzori te će putnici i zaposlenici putem aplikacije moći pratiti točan broj putnika u svakom vozilu, posljednju stanicu na kojoj je vozilo bilo, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
+GPVŽ će modernizirati postojeći sustav nadogradnjom vozila. Na sva vrata vozila postavit će se senzori i GPS te će putnici i zaposlenici putem aplikacije moći pratiti točan broj putnika u svakom vozilu, te posljednju stanicu na kojoj je vozilo bilo, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
 
 **Modernizacija stanica:**
 Putnici će imati mogućnost samostalne kupnje karata na kioscima, uz prikaz najbrže linije, mogućih presjedanja i najbliže stanice za željeno odredište. Na samim stanicama bit će vidljivo vrijeme dolaska sljedećeg vozila i informacije o liniji. Na svakoj stanici će se dodati ekran koji prikazuje jasan vozni red za sve linije koje prolaze tom stanicom.
@@ -31,9 +31,15 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 * **GPVŽ (Gradski prijevoz Varaždin)** - Softversko rješenje za modernizaciju usluge Gradskih autobusa Varaždin.
 * **Senzori** - Uređaji koji detektiraju ili mjere fizičke svojstva i signale te ih pretvaraju u čitljive podatke. U kontekstu GPVŽ-a, senzori će se koristiti za praćenje broja putnika u vozilima.
-* **Autobusna linija** - Ruta kojom autobus redovito putuje s određenim brojem stanica.
-* **Kiosci** - Samoposlužni terminali koji omogućuju korisnicima obavljanje transakcija. U kontekstu GPVŽ-a, kiosci će omogućiti putnicima samostalnu kupnju karata.
-* **Vozni red** - Raspored vremena dolaska i odlaska vozila na određenim stanicama.
+* **Autobusna stanica** - posebno izgrađena i/ili označena prometna površina određena za zaustavljanje autobusa, koja omogućava sigurni ulazak, odnosno izlazak putnika u/iz vozila
+* **Javni prijevoz** - cestovni prijevoz putnika ili tereta koji je pod istim uvjetima dostupan svim korisnicima prijevoznih usluga i koji se obavlja u komercijalne svrhe, radi ostvarenja dobiti od strane prijevoznika
+* ** Jedinstvena vozna karta** - vozna karta koja putniku omogućava korištenje javnog linijskog prijevoza putnika u različitim granama prometa na području Republike Hrvatske, koji obavljaju različiti prijevoznici s različitim prijevoznim sredstvima, u okviru tarifne unije ili drugih oblika integriranog prijevoza putnika
+* **Linija** - relacija (kod direktnog prijevoza) ili skup relacija (kod ekspresnog i putničkog prijevoza) obavljanja prijevoza putnika u cestovnom prometu od početnog do završnog autobusnog kolodvora, putničkog terminala, odnosno autobusnog stajališta, na kojoj se prevoze putnici po registriranom i objavljenom voznom redu s jednim ili više polazaka
+* **Putnik** - osoba koju prijevoznik prevozi uz naknadu javnim prijevozom ili bez naknade prijevozom za vlastite ili osobne potrebe, s vozilom kojim se obavlja neki od oblika prijevoza putnika definiranih ovim Zakonom
+* **Prijevoz u cestovnom prometu** - svaki prijevoz putnika ili tereta, uključujući i vožnju praznog ili nenatovarenog vozila u vezi s tim prijevozom
+* **Vozilo** - autobus ili osobno vozilo koji su namijenjeni isključivo prijevozu putnika, odnosno motorno vozilo, prikolica, poluprikolica ili skup vozila koja su namijenjena isključivo za prijevoz tereta, u smislu ovoga Zakona
+* **Vozni red** -pisani akt koji najmanje sadrži: naziv prijevoznika, naziv linije na kojoj se obavlja prijevoz, vrstu linije, redoslijed autobusnih kolodvora, putničkih terminala odnosno autobusnih stajališta te njihovu udaljenost od mjesta gdje počinje linija, vrijeme dolaska i polaska s autobusnih kolodvora, putničkih terminala odnosno autobusnih stajališta, režim održavanja linije, razdoblje u kojem se održava linija te rok važenja voznog reda
+* **Vozna karta** - prijevozna isprava koja se izdaje putniku u javnom linijskom prijevozu putnika, na kojoj je najmanje navedeno polazište, odredište i cijena prijevoza te naziv prijevoznika; koja može biti u papirnatom ili elektroničkom obliku, a dokaz je sklopljenog ugovora o prijevozu, sklopljene police osiguranja tijekom prijevoza te plaćene naknade za prijevoz
 
 ### 1.4. Reference
 
@@ -44,17 +50,15 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 ### 1.5. Struktura dokumenta
 
-U **poglavlju 2** Evaluation Manager stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim
+U **poglavlju 2** GPVŽ stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim
 sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Zatim, na sažet način
-opisujemo osnovne funkcije koje će Evaluation Manager izvršavati, karakteristike korisnika koji će koristiti
+opisujemo osnovne funkcije koje će GPVŽ izvršavati, karakteristike korisnika koji će koristiti
 softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
 
-U **poglavlju 3** definiramo funkcionalne zahtjeve za Evaluation Manager na onoj razini detalja koja je
-dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te
-testerima da osmisle testne slučajeve.
+U **poglavlju 3** definiramo funkcionalne zahtjeve za GPVŽ na onoj razini detalja koja je
+dovoljna razvojnom timu da započnu sa osmišljavanjem i implementacijom rješenja, te da osmisle testne slučajeve.
 
-U **poglavlju 4** definiramo nefunkcionalne zahtjeve za Evaluation Manager koje dizajneri i programeri
-trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
+U **poglavlju 4** definiramo nefunkcionalne zahtjeve za GPVŽ koje razvojni tim treba uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
 
 U **poglavlju 5** vizualiziramo način interakcije korisnika s Evaluation Manager-om na način da skiciramo
 grafičko korisničko sučelje.
