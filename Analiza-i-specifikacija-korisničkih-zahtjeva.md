@@ -14,10 +14,10 @@ _Recommended Practice for Software Requirements Specifications._
 
 Gradski autobusi Varaždin pružaju nezamjenjivu uslugu svakodnevno povezujući grad i njegovo okruženje. Veliki
 broj putnika se oslanja na gradski prijevoz kako bi na vrijeme stigli na posao, školu, liječniku,
-te kako bi obavili različite obveze u gradu. U skladu s tim, planiramo razviti potpuno novo softversko rješenje, pod nazivom GPVŽ, koje će podići standard usluge koju pruža Gradski autobusi Varaždin.
+te kako bi obavili različite obveze u gradu. U skladu s tim, planiramo razviti potpuno novo softversko rješenje, pod nazivom GPVŽ, koje će podići standard usluge koju pruža naručitelj (Gradski autobusi Varaždin).
 
 **Modernizacija vozila:**
-GPVŽ će revolucionirati postojeći sustav nadogradnjom vozila. Putnici će putem aplikacije moći pratiti broj putnika u vozilu, trenutnu stanicu, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
+GPVŽ će modernizirati postojeći sustav nadogradnjom vozila. Putnici će putem aplikacije moći pratiti broj putnika u vozilu, trenutnu stanicu, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
 
 **Modernizacija stanica:**
 Putnici će imati mogućnost samostalne kupnje karata na kioscima, uz prikaz najbrže linije, mogućih presjedanja i najbliže stamice za željeno odredište. Na samim stanicama bit će vidljivo vrijeme dolaska sljedećeg vozila i informacije o liniji.
@@ -25,7 +25,7 @@ Putnici će imati mogućnost samostalne kupnje karata na kioscima, uz prikaz naj
 **Automatizacija procesa:**
 Umjesto ručnog definiranja vozila, stanica, autobusnih linija i voznog reda, novi softver omogućit će zaposlenicima jednostavno definiranje svih elemenata, te pregled svih informacija unutar aplikacije.
 
-Ovaj sveobuhvatan pristup modernizaciji Gradskog Prijevoza Varaždin donijet će poboljšanja koja će biti od koristi svim korisnicima usluge, čineći gradski prijevoz ugodnijim i učinkovitijim za sve.
+Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin donijet će poboljšanja koja će biti od koristi svim korisnicima usluge, čineći gradski prijevoz ugodnijim i učinkovitijim za sve.
 
 ### 1.3. Definicije, akronimi i skraćenice
 
