@@ -17,13 +17,13 @@ broj putnika se oslanja na gradski prijevoz kako bi na vrijeme stigli na posao, 
 te kako bi obavili različite obveze u gradu. U skladu s tim, planiramo razviti potpuno novo softversko rješenje, pod nazivom GPVŽ, koje će podići standard usluge koju pruža naručitelj (Gradski autobusi Varaždin).
 
 **Modernizacija vozila:**
-GPVŽ će modernizirati postojeći sustav nadogradnjom vozila. Putnici će putem aplikacije moći pratiti broj putnika u vozilu, trenutnu stanicu, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
+GPVŽ će modernizirati postojeći sustav nadogradnjom vozila. Na sva vrata vozila postavit će se senzori te će putnici i zaposlenici putem aplikacije moći pratiti točan broj putnika u svakom vozilu, posljednju stanicu na kojoj je vozilo bilo, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
 
 **Modernizacija stanica:**
-Putnici će imati mogućnost samostalne kupnje karata na kioscima, uz prikaz najbrže linije, mogućih presjedanja i najbliže stamice za željeno odredište. Na samim stanicama bit će vidljivo vrijeme dolaska sljedećeg vozila i informacije o liniji.
+Putnici će imati mogućnost samostalne kupnje karata na kioscima, uz prikaz najbrže linije, mogućih presjedanja i najbliže stanice za željeno odredište. Na samim stanicama bit će vidljivo vrijeme dolaska sljedećeg vozila i informacije o liniji. Na svakoj stanici će se dodati ekran koji prikazuje jasan vozni red za sve linije koje prolaze tom stanicom.
 
 **Automatizacija procesa:**
-Umjesto ručnog definiranja vozila, stanica, autobusnih linija i voznog reda, novi softver omogućit će zaposlenicima jednostavno definiranje svih elemenata, te pregled svih informacija unutar aplikacije.
+Umjesto ručnog definiranja vozila, stanica, autobusnih linija i voznog reda, novi softver omogućit će zaposlenicima jednostavno definiranje svih elemenata, te pregled svih informacija unutar aplikacije. Zaposlenici će definirane vozne redove putem softverskog rješenja jednostavno moći isprintati.
 
 Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin donijet će poboljšanja koja će biti od koristi svim korisnicima usluge, čineći gradski prijevoz ugodnijim i učinkovitijim za sve.
 
