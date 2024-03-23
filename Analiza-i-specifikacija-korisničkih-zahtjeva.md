@@ -5,7 +5,10 @@
 
 ### 1.1. Svrha
 
-Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika na području grada Varaždina. Specifikacija zahtjeva izrađena je na temelju korisničkih zahtjeva dostavljenih od strane poduzeća Gradski autobusi Varaždin. Ovaj dokument namijenjen je razvojnom timu odgovornom za stvaranje programskog rješenja te odgovornim osobama poduzeća Gradski autobusi Varaždin. 
+Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika na području grada Varaždina. Specifikacija zahtjeva izrađena je na temelju korisničkih zahtjeva dostavljenih od strane predstavnika poduzeća Gradski autobusi Varaždin. Ovaj dokument namijenjen je razvojnom timu odgovornom za stvaranje programskog rješenja te predstavnicima poduzeća Gradski autobusi Varaždin. Ovaj dokument ima i svrhu ugovora između naručitelja (predstavnici poduzeća Gradski autobusi Varaždin) i izvođača (razvojnog tima).
+
+Sama struktura dokumenta se temelji na predlošku definiranom u dokumentu IEEE 830-1998
+Recommended Practice for Software Requirements Specifications.
 
 ### 1.2. Opseg
 
