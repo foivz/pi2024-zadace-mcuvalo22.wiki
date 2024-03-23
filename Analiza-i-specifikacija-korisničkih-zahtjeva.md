@@ -44,6 +44,21 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 ### 1.5. Struktura dokumenta
 
+U **poglavlju 2** Evaluation Manager stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim
+sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Zatim, na sažet način
+opisujemo osnovne funkcije koje će Evaluation Manager izvršavati, karakteristike korisnika koji će koristiti
+softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+
+U **poglavlju 3** definiramo funkcionalne zahtjeve za Evaluation Manager na onoj razini detalja koja je
+dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te
+testerima da osmisle testne slučajeve.
+
+U **poglavlju 4** definiramo nefunkcionalne zahtjeve za Evaluation Manager koje dizajneri i programeri
+trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
+
+U **poglavlju 5** vizualiziramo način interakcije korisnika s Evaluation Manager-om na način da skiciramo
+grafičko korisničko sučelje.
+
 
 ## 2. Općeniti opis
 
