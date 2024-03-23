@@ -29,11 +29,11 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 ### 1.3. Definicije, akronimi i skraćenice
 
-**GPVŽ (Gradski prijevoz Varaždin)** - Softversko rješenje za modernizaciju usluge Gradskih autobusa Varaždin.
-**Senzori **- Uređaji koji detektiraju ili mjere fizičke svojstva i signale te ih pretvaraju u čitljive podatke. U kontekstu > GPVŽ-a, senzori će se koristiti za praćenje broja putnika u vozilima.
-**Autobusna linija** - Ruta kojom autobus redovito putuje s određenim brojem stanica.
-**Kiosci** - Samoposlužni terminali koji omogućuju korisnicima obavljanje transakcija. U kontekstu GPVŽ-a, kiosci će omogućiti putnicima samostalnu kupnju karata.
-**Vozni red** - Raspored vremena dolaska i odlaska vozila na određenim stanicama.
+* **GPVŽ (Gradski prijevoz Varaždin)** - Softversko rješenje za modernizaciju usluge Gradskih autobusa Varaždin.
+* **Senzori **- Uređaji koji detektiraju ili mjere fizičke svojstva i signale te ih pretvaraju u čitljive podatke. U kontekstu > GPVŽ-a, senzori će se koristiti za praćenje broja putnika u vozilima.
+* **Autobusna linija** - Ruta kojom autobus redovito putuje s određenim brojem stanica.
+* **Kiosci** - Samoposlužni terminali koji omogućuju korisnicima obavljanje transakcija. U kontekstu GPVŽ-a, kiosci će omogućiti putnicima samostalnu kupnju karata.
+* **Vozni red** - Raspored vremena dolaska i odlaska vozila na određenim stanicama.
 
 ### 1.4. Reference
 
