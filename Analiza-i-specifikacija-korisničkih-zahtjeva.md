@@ -50,18 +50,13 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 ### 1.5. Struktura dokumenta
 
-U **poglavlju 2** GPVŽ stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim
-sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Zatim, na sažet način
-opisujemo osnovne funkcije koje će GPVŽ izvršavati, karakteristike korisnika koji će koristiti
-softver, te ograničenja koja mogu utjecati na sam razvoj softverskog rješenja.
+U **drugom poglavlju**, GPVŽ se stavlja u kontekst. Opisujemo kako će korisnici, ali i drugi sustavi, softverska rješenja, hardver i komunikacijske tehnologije interagirati s GPVŽ-om. Također, na sažet način predstavljamo osnovne funkcije koje će GPVŽ obavljati, karakteristike korisnika koji će koristiti softver, te ograničenja koja bi mogla utjecati na razvoj softverskog rješenja.
 
-U **poglavlju 3** definiramo funkcionalne zahtjeve za GPVŽ na onoj razini detalja koja je
-dovoljna razvojnom timu da započnu sa osmišljavanjem i implementacijom rješenja, te da osmisle testne slučajeve.
+U **trećem poglavlju**, definiramo funkcionalne zahtjeve za GPVŽ. Ti zahtjevi su detaljno opisani kako bi razvojni tim mogao započeti s osmišljavanjem i implementacijom rješenja, te osmisliti testne slučajeve.
 
-U **poglavlju 4** definiramo nefunkcionalne zahtjeve za GPVŽ koje razvojni tim treba uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
+U **četvrtom poglavlju**, definiramo nefunkcionalne zahtjeve za GPVŽ. Razvojni tim treba uzeti u obzir ove zahtjeve prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
 
-U **poglavlju 5** vizualiziramo način interakcije korisnika s Evaluation Manager-om na način da skiciramo
-grafičko korisničko sučelje.
+U **petom poglavlju**, vizualiziramo način na koji korisnici interagiraju s GPVŽ-om. To činimo tako da skiciramo grafičko korisničko sučelje.
 
 
 ## 2. Općeniti opis
