@@ -12,13 +12,20 @@ _Recommended Practice for Software Requirements Specifications._
 
 ### 1.2. Opseg
 
-Gradski autobusi Varaždin svakodnevno i redovito voze gradskim i prigradskim relacijama. Veliki
+Gradski autobusi Varaždin pružaju nezamjenjivu uslugu svakodnevno povezujući grad i njegovo okruženje. Veliki
 broj putnika se oslanja na gradski prijevoz kako bi na vrijeme stigli na posao, školu, liječniku,
-te kako bi obavili različite obveze u gradu. Razvit ćemo potpuno novo softversko rješenje (dalje GPVŽ - _Gradski prijevoz Varaždin_) koje će dodatno podići razinu kvalitete usluge koju naručitelj nudi. 
+te kako bi obavili različite obveze u gradu. U skladu s tim, planiramo razviti potpuno novo softversko rješenje, pod nazivom GPVŽ, koje će podići standard usluge koju pruža Gradski autobusi Varaždin.
 
-GPVŽ će modernizirati zastarjeli sistem nadogradnjom **vozila** (unutar aplikacije putnik će vidjeti broj putnika u vozilu, prikaz posljednje stanice na kojoj je vozilo bilo, očekivano vrijeme dolaska na stanicu na kojoj se putnik nalazi, a vrijeme ukrcavanja će ubrzati očitavanje i odobravanje karte uređajem koji će se nalaziti na ulazu u svako vozilo) i **stanice** (omogućiti putnicima samostalnu kupnju vozne karte na kiosku, na kojem je moguć odabir željenog odredišta te prikaz najbrže linije, mogućih presjedanja i najbliže odredišne stanice, na stanici će se prikazivati vrijeme dolaska sljedećeg vozila i njegova linija). 
+**Modernizacija vozila:**
+GPVŽ će revolucionirati postojeći sustav nadogradnjom vozila. Putnici će putem aplikacije moći pratiti broj putnika u vozilu, trenutnu stanicu, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
 
-Zaposlenici trenutno ručno definiraju vozila, stanice, autobusne linije i vozni red. Novo softversko rješenje će omogućiti zaposlenicima definiranje vozila u voznom parku poduzeća, definiranje autobusnih stanica, autobusnih linija, voznog reda te pregled svega od navedenog unutar aplikacije.
+**Modernizacija stanica:**
+Putnici će imati mogućnost samostalne kupnje karata na kioscima, uz prikaz najbrže linije, mogućih presjedanja i najbliže stamice za željeno odredište. Na samim stanicama bit će vidljivo vrijeme dolaska sljedećeg vozila i informacije o liniji.
+
+**Automatizacija procesa:**
+Umjesto ručnog definiranja vozila, stanica, autobusnih linija i voznog reda, novi softver omogućit će zaposlenicima jednostavno definiranje svih elemenata, te pregled svih informacija unutar aplikacije.
+
+Ovaj sveobuhvatan pristup modernizaciji Gradskog Prijevoza Varaždin donijet će poboljšanja koja će biti od koristi svim korisnicima usluge, čineći gradski prijevoz ugodnijim i učinkovitijim za sve.
 
 ### 1.3. Definicije, akronimi i skraćenice
 
