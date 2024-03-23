@@ -5,6 +5,8 @@
 
 ### 1.1. Svrha
 
+Ovaj dokument predstavlja specifikaciju softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika na području grada Varaždina. Specifikacija zahtjeva izrađena je na temelju korisničkih zahtjeva dostavljenih od strane poduzeća Gradski autobusi Varaždin. Ovaj dokument namijenjen je razvojnom timu odgovornom za stvaranje programskog rješenja te odgovornim osobama poduzeća Gradski autobusi Varaždin. 
+
 ### 1.2. Opseg
 
 ### 1.3. Definicije, akronimi i skraćenice
