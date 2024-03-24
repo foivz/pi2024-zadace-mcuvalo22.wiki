@@ -146,7 +146,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će ispisati linije u dolasku i vremena čekanja istih na svakoj stanici.
 Obrazloženje | Putnici na stanici putem info ekrana trebaju biti informirani o linijama koje dolaze i vremenima čekanja za svaku od navedenih linija. 
-Način provjere | Linije u dolasku i vremena dolaska moraju biti točni i vidlivi na svim stanicama.
+Način provjere | Linije u dolasku i vremena dolaska moraju biti točni i vidljivi na svim stanicama. Provjerit će se točnost prikazanih informacija na info ekranima.
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
@@ -154,7 +154,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će prikazati vozni red na stanici za sve linije koje staju na tu stanicu
 Obrazloženje | Putnici na stanici putem info ekrana trebaju biti informirani o linijama koje prolaze tom stanicom i voznim redom istih kako bi mogli planirati svoje putovanje.
-Način provjere | Linije definirane za tu stanicu i vozni red definiran za te linije mora biti točan o vidljiv na info ekranu.
+Način provjere | Linije definirane za tu stanicu i vozni red definiran za te linije moraju biti točni i vidljivi na info ekranu. Provjerit će se točnost prikazanih informacija na info ekranima.
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
@@ -162,7 +162,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku za sve korisnike
 Obrazloženje | Kako bi se olakšala kupnja karata i smanjila kašnjenja (vozači više ne prodaju karte), potrebno je omogućiti putnicima da samostalno kupuju karte na kioscima bez potrebe za interakcijom s osobljem. Za korištenje kioska nije potrebna autentifikacija. Korisnik može odabrati vrstu željene karte te putem POS uređaja istu platiti i primiti otisnutu kartu.
-Način provjere | 
+Način provjere | Kupnja karte na kiosku treba rezultirati ispisom karte. U slučaju neuspješne transakcije, korisnik treba biti obaviješten o grešci.
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
@@ -170,7 +170,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će uputiti putnika najbržom linijom do odredišta, prikazati moguća presjedanja i najbliže stanice za željeno odredište.
 Obrazloženje | Unosom željene lokacije putem samoposlužnog kioska u sustav putnik je informiran o najbržem putu do odredišta odgovarajućom autobusnom linijom, mogućim presjedanjima i najbližim stanicama kako bi uspješno stigao do željenog odredišta.
-Način provjere | 
+Način provjere | Informacije o najbržem putu do odredišta, mogućim presjedanjima i najbližim stanicama moraju biti točne i vidljive. Provjerit će se točnost prikazanih informacija na samoposlužnim kioscima.
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
@@ -178,7 +178,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će prikazati trenutnu lokaciju svakog autobusa za korisnike s ulogom _putnik_ i _zaposlenik_.
 Obrazloženje | Ova funkcionalnost omogućuje korisnicima da vide gdje se svaki autobus trenutno nalazi kako bi mogli pratiti stanje u prometu i eventualne zastoje na liniji kojom vozilo prometuje.
-Način provjere | 
+Način provjere | Trenutna lokacija svakog autobusa treba biti točna i vidljiva unutar sustava. Provjerit će se točnost prikazanih informacija o lokaciji autobusa.
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
@@ -186,7 +186,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove za korisnike s ulogom _zaposlenik_.
 Obrazloženje | Za učinkovito upravljanje sustavom zaposlenik za potrebe sasanka ima fizičku kopiju zapisa iz sustava o dostupnim vozilima, definiranim stanicama, autobusnim linijama i voznim redovima.
-Način provjere | 
+Način provjere | Strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove treba biti točan i vidljiv unutar sustava. Provjerit će se točnost generiranog ispisa.
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
@@ -194,47 +194,14 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
 Obrazloženje | Za validaciju karata potrebno je omogućiti komunikaciju sustava s uređajima za odobravanje karata postavljenim unutar vozila. 
-Način provjere | Provjeriti može li sustav komunicirati s uređajima
-Prioritet [1-5] | 1
+Način provjere | Provjerit će se može li sustav uspješno komunicirati s uređajima za odobravanje karata.Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
 10 | FZ-10
 -- | --
 Zahtjev | Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu za korisnike s ulogama  _zaposlenik_ i _putnik_.
 Obrazloženje | Za praćenje kapaciteta vozila potrebno je znati točan broj putnika u svakom vozilu. Ova funkcionalnost omogućuje zaposlenicima da vide koliko putnika se trenutno nalazi u svakom vozilu te im daje mogućnost vođenja statistike kako bi unaprijedili svoje usluge povećanjem kapaciteta na određenim linijama. Za korisnike uloge _putnik_ ova funkcionalnost daje mogućnost pregleda dostupnog kapaciteta vozila te mogućnost izbjegavanja eventualnih gužvi,
-Način provjere | 
-Prioritet [1-5] | 3
-Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
-
-7 | FZ-7
--- | --
-Zahtjev | Sustav će prikazati trenutnu lokaciju svakog autobusa za korisnike s ulogom _putnik_ i _zaposlenik_.
-Obrazloženje | Ova funkcionalnost omogućuje korisnicima da vide gdje se svaki autobus trenutno nalazi kako bi mogli pratiti stanje u prometu i eventualne zastoje na liniji kojom vozilo prometuje.
-Način provjere | 
-Prioritet [1-5] | 3
-Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
-
-8 | FZ-8
--- | --
-Zahtjev | Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove za korisnike s ulogom _zaposlenik_.
-Obrazloženje | Za učinkovito upravljanje sustavom zaposlenik za potrebe sasanka ima fizičku kopiju zapisa iz sustava o dostupnim vozilima, definiranim stanicama, autobusnim linijama i voznim redovima.
-Način provjere | 
-Prioritet [1-5] | 3
-Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
-
-9 | FZ-9
--- | --
-Zahtjev | Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
-Obrazloženje | Za validaciju karata potrebno je omogućiti komunikaciju sustava s uređajima za odobravanje karata postavljenim unutar vozila. 
-Način provjere | Provjeriti može li sustav komunicirati s uređajima
-Prioritet [1-5] | 1
-Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
-
-10 | FZ-10
--- | --
-Zahtjev | Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu za korisnike s ulogama  _zaposlenik_ i _putnik_.
-Obrazloženje | Za praćenje kapaciteta vozila potrebno je znati točan broj putnika u svakom vozilu. Ova funkcionalnost omogućuje zaposlenicima da vide koliko putnika se trenutno nalazi u svakom vozilu te im daje mogućnost vođenja statistike kako bi unaprijedili svoje usluge povećanjem kapaciteta na određenim linijama. Za korisnike uloge _putnik_ ova funkcionalnost daje mogućnost pregleda dostupnog kapaciteta vozila te mogućnost izbjegavanja eventualnih gužvi,
-Način provjere | 
+Način provjere | Točan broj putnika u svakom vozilu treba biti vidljiv unutar sustava. Provjerit će se točnost prikazanih informacija o broju putnika.
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
