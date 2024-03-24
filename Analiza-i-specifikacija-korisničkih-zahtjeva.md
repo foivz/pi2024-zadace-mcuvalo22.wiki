@@ -107,7 +107,7 @@ Visoka razina sigurnosti je ključna, osobito u obradi osjetljivih podataka kori
 ### 2.5. Pretpostavke i ovisnosti
 
 * Pretpostavlja se da će sva vozila biti opremljena potrebnom hardverskom opremom (senzori, GPS, uređaji za očitavanje karata) koja je potrebna za funkcioniranje sustava.
-Pretpostavlja se da će sve stanice biti opremljene kioscima za samoposlužnu kupnju karata i ekranima za prikaz voznog reda.
+* Pretpostavlja se da će sve stanice biti opremljene kioscima za samoposlužnu kupnju karata i ekranima za prikaz voznog reda.
 * Pretpostavlja se da će korisnici imati pristup internetu kako bi mogli koristiti aplikaciju.
 * Pretpostavlja se da će zaposlenici biti obučeni za korištenje softverskog rješenja.
 Ovisnosti:
