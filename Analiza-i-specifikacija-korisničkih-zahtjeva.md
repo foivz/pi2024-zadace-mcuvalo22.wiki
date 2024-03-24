@@ -233,14 +233,19 @@ U budućim verzijama softvera bit će realizirani ostali zahtjevi:
 
 ### 4.1. Izgled softvera
 
+Softver će biti dizajniran s naglaskom na modernost i jednostavnost, pružajući intuitivno korisničko iskustvo koje je lako razumljivo i pristupačno svim korisnicima. Estetika će biti suvremena i čista, s minimalističkim pristupom koji omogućuje brzo i učinkovito kretanje kroz sustav, dizajn će biti univerzalan i privlačan za sve korisnike.
+
 ### 4.2. Upotrebljivost softvera
+
+Softver je dizajniran s naglaskom na intuitivnost, omogućujući korisnicima da lako razumiju i koriste različite funkcionalnosti bez potrebe za opsežnim treningom ili uputama. Sučelje je pristupačno i jednostavno za korištenje, s jasno označenim gumbima, ikonama i izbornicima.
 
 ### 4.3. Performanse softvera
 
-### 4.4. Izvođenje softvera i okruženje
+Softver je optimiziran za brzo i učinkovito izvršavanje zadataka, smanjujući vrijeme čekanja i povećavajući produktivnost korisnika.
+Softver je pouzdan i konzistentan u svojim performansama, pružajući korisnicima pouzdane informacije i usluge bez prekida ili pogrešaka.
 
 ### 4.5. Sigurnost i privatnost
 
-### 4.6. Ostalo
+Sve informacije pohranjene u sustavu su sigurno zaštićene. Sustav slijedi odredbe GDPR-a. Sustav koristi napredne sigurnosne protokole za zaštitu podataka od neovlaštenog pristupa, izmjene ili brisanja. Sustav je dizajniran s poštovanjem privatnosti korisnika. Svi osobni podaci korisnika se prikupljaju, pohranjuju i koriste u skladu s relevantnim zakonima o zaštiti podataka. Korisnici imaju pravo na pristup svojim podacima, kao i na njihovo ispravljanje ili brisanje. 
 
 ## 5. Skice zaslona
