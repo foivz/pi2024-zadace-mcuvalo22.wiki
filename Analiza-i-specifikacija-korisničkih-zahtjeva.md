@@ -47,6 +47,7 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 2. Dokument _Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika_
 3. "Zakon o prijevozu u cestovnom prometu", 2022. [Online]. Available: https://www.zakon.hr/z/245/Zakon-o-prijevozu-u-cestovnom-prometu
+4. "
 
 ### 1.5. Struktura dokumenta
 
@@ -125,13 +126,53 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 ## 3. Funkcionalni zahtjevi
 
-Identifikator | Jedinstveni identifikator zahtjeva.
+1 | FZ-1
 -- | --
-Zahtjev | Opis zahtjeva u obliku „Sustav će   omogućiti <funkcionalnost> <objekt> uz <ograničenja>“.   Stil pisanja treba biti ujednačen. Prilikom formulacije vodite se prihvaćenim   smjernicama za definiranje zahtjeva, kao npr. onima navedenim u INCOSE   Smjernicama za pisanje zahtjeva.
-Obrazloženje | Obrazloženje zašto zahtjev   postoji/zašto je potreban.
-Način   provjere | Kriterij provjere ili testni scenarij   koji će omogućiti utvrđivanje je li zahtjev ispunjen ili nije.
-Prioritet   [1-5] | Prioritet zahtjeva (1 – najveći   prioritet, 5 najmanji prioritet)
+Zahtjev | Sustav će omogućiti registraciju i prijavu u sustav za korisnike s ulogama putnik i zaposlenik.
+Obrazloženje | Ograničavanje pristupa sustavu na ovlaštene korisnike je ključno za sigurnost i integritet podataka. Ova funkcionalnost omogućuje korisnicima da se registriraju i prijave u sustav, čime se osigurava da samo ovlašteni korisnici mogu pristupiti određenim funkcionalnostima sustava.
+Način   provjere | Provjeriti može li se novi korisnik registrirati i prijaviti.
+Prioritet   [1-5] | 1
 Izvor/Porijeklo | Naziv dokumenta kojim je zahtjev   propisan ili dionika koji je podnio zahtjev.
+
+2 | FZ-2
+-- | --
+Zahtjev | Sustav će omogućiti definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda za korisnike s ulogom zaposlenik.
+Obrazloženje | Za učinkovito upravljanje voznom parku i voznim redom potrebno je omogućiti zaposlenicima da definiraju vozila, stanice, linije i voznog reda. Ova funkcionalnost omogućuje zaposlenicima da unesu i ažuriraju podatke o vozilima, stanicama, linijama i voznim redovima.
+Način provjere | Provjeriti može li se dodati novo vozilo, stanica, linija i voznog reda.
+Prioritet [1-5] | 1
+Izvor/Porijeklo | awfawf
+
+3 | FZ-3
+-- | --
+Zahtjev | Sustav će ispisati linije u dolasku i vremena čekanja na svakoj stanici
+Obrazloženje | Putnici trebaju biti informirani o linijama koje dolaze i vremenima čekanja na svakoj stanici kako bi mogli planirati svoje putovanje. Ova funkcionalnost omogućuje putnicima da vide koje linije dolaze na stanicu i koliko dugo trebaju čekati.
+Način provjere | Provjeriti ispisuje li sustav točne informacije
+Prioritet [1-5] | 2
+Izvor/Porijeklo | awfawf
+
+4 | FZ-4
+-- | --
+Zahtjev | Sustav će prikazati cijeli vozni red na stanici za sve linije koje prolaze tom stanicom
+Obrazloženje | Putnici trebaju biti informirani o svim linijama koje prolaze kroz stanicu kako bi mogli planirati svoje putovanje. Ova funkcionalnost omogućuje putnicima da vide cijeli vozni red za sve linije koje prolaze kroz stanicu.
+Način provjere | Provjeriti prikazuje li sustav točne informacije
+Prioritet [1-5] | 2
+Izvor/Porijeklo | awfawf
+
+5 | FZ-5
+-- | --
+Zahtjev | Sustav će omogućiti kupnju vozne karte na samoposlužnom kiosku za sve korisnike
+Obrazloženje | Kako bi se olakšala kupnja karata i smanjile gužve na blagajnama, potrebno je omogućiti putnicima da samostalno kupuju karte na kioscima bez potrebe za interakcijom s osobljem.
+Način provjere | Provjeriti može li putnik kupiti kartu
+Prioritet [1-5] | 1
+Izvor/Porijeklo | awfawf
+
+6 | FZ-6
+-- | --
+Zahtjev | Sustav će omogućiti kupnju vozne karte na samoposlužnom kiosku za sve korisnike
+Obrazloženje | Kako bi se olakšala kupnja karata i smanjile gužve na blagajnama, potrebno je omogućiti putnicima da samostalno kupuju karte na kioscima bez potrebe za interakcijom s osobljem.
+Način provjere | Provjeriti može li putnik kupiti kartu
+Prioritet [1-5] | 1
+Izvor/Porijeklo | awfawf
 
 ### 3.1. Dinamika realizacije zahtjeva
 
