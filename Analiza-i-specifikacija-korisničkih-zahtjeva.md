@@ -130,8 +130,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 -- | --
 Zahtjev | Sustav će omogućiti registraciju i prijavu u sustav za korisnike s ulogama _putnik_ i _zaposlenik_.
 Obrazloženje | Ograničavanje pristupa sustavu na ovlaštene korisnike je ključno za sigurnost i integritet podataka. Ova funkcionalnost omogućuje korisnicima da se registriraju i prijave u sustav, čime se osigurava da samo ovlašteni korisnici mogu pristupiti određenim funkcionalnostima sustava.
-Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom i omogućiti korisniku daljnji rad u sustavu. U slučaju neispravnih korisničkih podataka
-autentifikacija treba biti neuspješna i neće biti moguć rad u sustavu.
+Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom i omogućiti korisniku daljnji rad u sustavu. U slučaju neispravnih korisničkih podataka autentifikacija treba biti neuspješna i neće biti moguć rad u sustavu.
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
