@@ -278,9 +278,28 @@ Sve informacije pohranjene u sustavu su sigurno zaštićene. Sustav slijedi odre
 
 ![Linije](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2010.png)
 
-### 5.7. Skica zaslona za upravljanje voznim redovima
+### 5.8. Skica zaslona za upravljanje voznim redovima
 
 ![Vozni red](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2011.png)
+
+### 5.9. Skica zaslona za prikaz linija u dolasku na info-zaslonima
+
+![Dolasci](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2012.png)
+
+### 5.10. Skica zaslona za prikaz voznog reda na info-zaslonima
+
+![Vozni red](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2013.png)
+
+### 5.11. Skica zaslona za kupnju karata
+
+![Kupnja karata](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2014.png)
+
+### 5.12. Skica zaslona za praćenje vozila
+
+![Praćenje vozila](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2015.png)
+
+
+
 
 
 
