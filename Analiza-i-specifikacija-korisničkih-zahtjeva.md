@@ -31,7 +31,6 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 * **GPVŽ (Gradski prijevoz Varaždin)** - Softversko rješenje za modernizaciju usluge Gradskih autobusa Varaždin.
 * **Senzori** - Uređaji koji detektiraju ili mjere fizičke svojstva i signale te ih pretvaraju u čitljive podatke. U kontekstu GPVŽ-a, senzori će se koristiti za praćenje broja putnika u vozilima.
-* **GPS** - kratica za Global Positioning System. To je mreža satelita koja kontinuirano odašilje kodirane informacije, s pomoću kojih je omogućeno precizno određivanje položaja na Zemlji.
 * **Autobusna stanica** - posebno izgrađena i/ili označena prometna površina određena za zaustavljanje autobusa, koja omogućava sigurni ulazak, odnosno izlazak putnika u/iz vozila
 * **Javni prijevoz** - cestovni prijevoz putnika ili tereta koji je pod istim uvjetima dostupan svim korisnicima prijevoznih usluga i koji se obavlja u komercijalne svrhe, radi ostvarenja dobiti od strane prijevoznika
 * **Jedinstvena vozna karta** - vozna karta koja putniku omogućava korištenje javnog linijskog prijevoza putnika u različitim granama prometa na području Republike Hrvatske, koji obavljaju različiti prijevoznici s različitim prijevoznim sredstvima, u okviru tarifne unije ili drugih oblika integriranog prijevoza putnika
@@ -41,6 +40,10 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 * **Vozilo** - autobus ili osobno vozilo koji su namijenjeni isključivo prijevozu putnika, odnosno motorno vozilo, prikolica, poluprikolica ili skup vozila koja su namijenjena isključivo za prijevoz tereta, u smislu ovoga Zakona
 * **Vozni red** -pisani akt koji najmanje sadrži: naziv prijevoznika, naziv linije na kojoj se obavlja prijevoz, vrstu linije, redoslijed autobusnih kolodvora, putničkih terminala odnosno autobusnih stajališta te njihovu udaljenost od mjesta gdje počinje linija, vrijeme dolaska i polaska s autobusnih kolodvora, putničkih terminala odnosno autobusnih stajališta, režim održavanja linije, razdoblje u kojem se održava linija te rok važenja voznog reda
 * **Vozna karta** - prijevozna isprava koja se izdaje putniku u javnom linijskom prijevozu putnika, na kojoj je najmanje navedeno polazište, odredište i cijena prijevoza te naziv prijevoznika; koja može biti u papirnatom ili elektroničkom obliku, a dokaz je sklopljenog ugovora o prijevozu, sklopljene police osiguranja tijekom prijevoza te plaćene naknade za prijevoz
+* **NFC** - eng. Near Field Communication odnosno u prijevodu bežična tehnologija prijenosa podataka na male udaljenosti. Koristi se za prijenos podataka između dva uređaja. Podaci mogu biti fotografije, video zapisi, dokumenti ili čak plaćanje usluga i proizvoda. 
+* **DBMS** - Sustav za upravljanje bazama podataka (DBMS) softverski je paket dizajniran za definiranje, manipuliranje, preuzimanje i upravljanje podacima u bazi podataka. DBMS općenito manipulira samim podacima, formatom podataka, nazivima polja, strukturom zapisa i datotečnom strukturom. Također definira pravila za vrednovanje i manipuliranje ovim podacima.
+* **TCP/IP** - TCP/IP omogućuje komunikaciju preko raznih međusobno povezanih mreža i danas je najrasprostranjeniji protokol na lokalnim mrežama a također se na njemu zasniva i globalna mreža Internet.
+* **GPS** - kratica za Global Positioning System. To je mreža satelita koja kontinuirano odašilje kodirane informacije, s pomoću kojih je omogućeno precizno određivanje položaja na Zemlji.
 
 ### 1.4. Reference
 
@@ -49,6 +52,7 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 2. Dokument _Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika_
 3. "Zakon o prijevozu u cestovnom prometu", 2022. [Online]. Available: https://www.zakon.hr/z/245/Zakon-o-prijevozu-u-cestovnom-prometu
 4. "GPS za početnike, priredili Miljenko LAPAINE, Miroslava LAPAINE, Dražen TUTIĆ" , [Online]. Available: https://www.kartografija.hr/old_hkd/obrazovanje/prirucnici/gpspoc/gpspoc.htm
+5. "Wikipedia", [Online]. Available: https://hr.wikipedia.org/wiki/Glavna_stranica
 
 ### 1.5. Struktura dokumenta
 
@@ -209,8 +213,21 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 
 ### 3.1. Dinamika realizacije zahtjeva
 
-### 3.1. Dinamika realizacije zahtjeva
+U inicijalnoj verziji softvera bit će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje:
 
+* **FZ-1** - Sustav će omogućiti registraciju i prijavu u sustav za korisnike s ulogama _putnik_ i _zaposlenik_.
+* **FZ-2** - Sustav će omogućiti definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda za korisnike s ulogom _zaposlenik_.
+* **FZ-5** - Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku za sve korisnike.
+* **FZ-9** - Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
+* **FZ-10** - Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu za korisnike s ulogama  _zaposlenik_ i _putnik_.
+
+U budućim verzijama softvera bit će realizirani ostali zahtjevi:
+
+* **FZ-3** - Sustav će ispisati linije u dolasku i vremena čekanja istih na svakoj stanici.
+* **FZ-4** - Sustav će prikazati vozni red na stanici za sve linije koje staju na tu stanicu
+* **FZ-6** - Sustav će uputiti putnika najbržom linijom do odredišta, prikazati moguća presjedanja i najbliže stanice za željeno odredište.
+* **FZ-7** - Sustav će prikazati trenutnu lokaciju svakog autobusa za korisnike s ulogom _putnik_ i _zaposlenik_.
+* **FZ-8** - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove za korisnike s ulogom _zaposlenik_.
 
 ## 4. Nefunkcionalni zahtjevi
 
