@@ -249,3 +249,6 @@ Softver je pouzdan i konzistentan u svojim performansama, pružajući korisnicim
 Sve informacije pohranjene u sustavu su sigurno zaštićene. Sustav slijedi odredbe GDPR-a. Sustav koristi napredne sigurnosne protokole za zaštitu podataka od neovlaštenog pristupa, izmjene ili brisanja. Sustav je dizajniran s poštovanjem privatnosti korisnika. Svi osobni podaci korisnika se prikupljaju, pohranjuju i koriste u skladu s relevantnim zakonima o zaštiti podataka. Korisnici imaju pravo na pristup svojim podacima, kao i na njihovo ispravljanje ili brisanje. 
 
 ## 5. Skice zaslona
+
+### 5.1. Skica zaslona za registraciju i prijavu
+
