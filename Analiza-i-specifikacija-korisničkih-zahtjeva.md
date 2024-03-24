@@ -92,11 +92,23 @@ Budući korisnici softverskog rješenja GPVŽ-a očekuju od softvera sljedeće m
 
 ### 2.3. Karakteristike korisnika
 
+Korisnici koji će koristiti GPVŽ se po razini prava dijele u dvije grupe - _putnik_ i _zaposlenik_. Od svakog korisnika će se tražiti registracija u sustav, te prijava kod sljedećih pristupa sustavu. Za korištenje samoposlužnih kioska na stanici neće biti potrebna prijava.
+
+Uloga _putnik_ je uloga s nižom razinom prava, nakon pristupa sustavu dopušten je pregled autobusa koji trenutno prometuju, broj putnika u odabranom autobusu, posljednja stanica na kojoj je autobus bio, te pregled autobusnih linija i voznog reda. Budući da većinu grupe uloge _putnik_ čine penzioneri srednje-niske računalne i tehničke pismenosti aplikacija mora biti jednostavna i pristupačna.
+ 
+Uloga _zaposlenik_ je uloga s višom razinom prava, nakon pristupa sustavu dopušteno je izmjenjivati listu vozila, listu stanica, autobusne linije i definiranje voznih redova korištenjem ranije unesenih podataka. Sve podatke mogu i pregledati. Moguć je pregled svih autobusnih linija koje trenutno prometuju i broj putnika unutar istih. Moguća je izmjena podataka na info-panelima na autobusnim stanicama. Ulogu _zaposlenik_ čini grupa srednje-visoke računalne i tehničke pismenosti.
+
 ### 2.4. Ograničenja
+
+Prilagodba zakonskim propisima kao što su GDPR i fiskalizacija iziskuje pažljivo planiranje sigurnosti softverskog rješenja. Nadalje, optimizacija za ograničene resurse poput baterije i memorije mobilnih uređaja je bitna za učinkovito funkcioniranje. Integracija s postojećim sustavima za plaćanje i GPS praćenje zahtjeva temeljito testiranje i prilagodbu za kompatibilnost. 
+
+Visoka razina sigurnosti je ključna, osobito u obradi osjetljivih podataka korisnika prilikom obavljanja online kupnje. Konačno, postizanje visoke pouzdanosti i stabilnosti aplikacije zahtijeva primjenu najboljih praksi u programiranju, modeliranju i testiranju softvera, s tim da naručitelj nije postavio specifična ograničenja na metodološki pristup, alate i tehnologiju izrade.
 
 ### 2.5. Pretpostavke i ovisnosti
 
 ### 2.6. Ostalo
+
+Nema potrebe za elaboracijom dodatnih aspekata.
 
 
 ## 3. Funkcionalni zahtjevi
