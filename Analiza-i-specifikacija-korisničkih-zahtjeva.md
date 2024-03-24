@@ -195,7 +195,8 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 -- | --
 Zahtjev | Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
 Obrazloženje | Za validaciju karata potrebno je omogućiti komunikaciju sustava s uređajima za odobravanje karata postavljenim unutar vozila. 
-Način provjere | Provjerit će se može li sustav uspješno komunicirati s uređajima za odobravanje karata.Prioritet [1-5] | 1
+Način provjere | Provjerit će se može li sustav uspješno komunicirati s uređajima za odobravanje karata.
+Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
 10 | FZ-10
