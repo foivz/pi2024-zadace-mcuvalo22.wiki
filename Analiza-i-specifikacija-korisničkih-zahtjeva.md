@@ -31,6 +31,7 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 
 * **GPVŽ (Gradski prijevoz Varaždin)** - Softversko rješenje za modernizaciju usluge Gradskih autobusa Varaždin.
 * **Senzori** - Uređaji koji detektiraju ili mjere fizičke svojstva i signale te ih pretvaraju u čitljive podatke. U kontekstu GPVŽ-a, senzori će se koristiti za praćenje broja putnika u vozilima.
+* **GPS** - kratica za Global Positioning System. To je mreža satelita koja kontinuirano odašilje kodirane informacije, s pomoću kojih je omogućeno precizno određivanje položaja na Zemlji.
 * **Autobusna stanica** - posebno izgrađena i/ili označena prometna površina određena za zaustavljanje autobusa, koja omogućava sigurni ulazak, odnosno izlazak putnika u/iz vozila
 * **Javni prijevoz** - cestovni prijevoz putnika ili tereta koji je pod istim uvjetima dostupan svim korisnicima prijevoznih usluga i koji se obavlja u komercijalne svrhe, radi ostvarenja dobiti od strane prijevoznika
 * **Jedinstvena vozna karta** - vozna karta koja putniku omogućava korištenje javnog linijskog prijevoza putnika u različitim granama prometa na području Republike Hrvatske, koji obavljaju različiti prijevoznici s različitim prijevoznim sredstvima, u okviru tarifne unije ili drugih oblika integriranog prijevoza putnika
@@ -47,7 +48,7 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
 2. Dokument _Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika_
 3. "Zakon o prijevozu u cestovnom prometu", 2022. [Online]. Available: https://www.zakon.hr/z/245/Zakon-o-prijevozu-u-cestovnom-prometu
-4. "
+4. "GPS za početnike, priredili Miljenko LAPAINE, Miroslava LAPAINE, Dražen TUTIĆ" , [Online]. Available: https://www.kartografija.hr/old_hkd/obrazovanje/prirucnici/gpspoc/gpspoc.htm
 
 ### 1.5. Struktura dokumenta
 
