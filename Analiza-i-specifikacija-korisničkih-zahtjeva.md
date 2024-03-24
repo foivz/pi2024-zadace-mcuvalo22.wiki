@@ -63,23 +63,17 @@ U **petom poglavlju**, vizualiziramo način na koji korisnici interagiraju s GPV
 
 ### 2.1. Perspektiva proizvoda
 
-GPVŽ - Gradski prijevoz Varaždin je integrirano softversko rješenje koje služi za organizaciju gradskog prijevoza. Iako je samostalno u svojoj funkcionalnosti, ono je duboko integrirano s različitim povezanim sustavima i tehnologijama kako bi pružilo sveobuhvatnu uslugu.
+GPVŽ je integrirano softversko rješenje koje služi za organizaciju gradskog prijevoza. Iako je samostalno u svojoj funkcionalnosti, ono je duboko integrirano s različitim povezanim sustavima i tehnologijama kako bi pružilo sveobuhvatnu i kvalitetnu uslugu.
 
-Sustav je povezan sa senzorima za brojanje putnika u autobusu, omogućujući praćenje broja putnika u stvarnom vremenu. Ova integracija omogućuje precizno praćenje kapaciteta i optimizaciju rasporeda vožnje.
+Sustav je povezan sa senzorima za brojanje putnika u autobusu, omogućujući praćenje broja putnika u stvarnom vremenu. GPVŽ je također povezan s internetom i mrežama, omogućujući komunikaciju i razmjenu podataka u stvarnom vremenu. Ova povezanost omogućuje ažuriranje informacija o voznim redovima, linijama i vozilima u stvarnom vremenu.
 
-GPVŽ je također povezan s internetom i mrežama, omogućujući komunikaciju i razmjenu podataka u stvarnom vremenu. Ova povezanost omogućuje ažuriranje informacija o voznim redovima, linijama i vozilima u stvarnom vremenu, pružajući korisnicima najnovije informacije.
-
-GPVŽ koristi vlastite baze podataka (DBMS) za pohranu i obradu informacija. Ove baze podataka sadrže informacije o voznim redovima, linijama, vozilima, zaposlenicima i putnicima.
-
-Sustav također koristi GPS tehnologiju za praćenje lokacije autobusa. Ova integracija omogućuje korisnicima da u stvarnom vremenu prate lokaciju autobusa, pružajući im točne informacije o vremenu dolaska.
+GPVŽ koristi vlastite baze podataka (DBMS) za pohranu i obradu informacija. Ove baze podataka sadrže informacije o voznim redovima, linijama, vozilima, zaposlenicima i putnicima. Sustav također koristi GPS tehnologiju za praćenje lokacije autobusa. Ova integracija omogućuje korisnicima da u stvarnom vremenu prate lokaciju vozila.
 
 GPVŽ izravno koristi različite vrste hardvera i komunikacijskih tehnologija. Računala se koriste za pristup sustavu i izmjenu podataka. Info ekrani, koji se nalaze na svim stanicama, prikazuju informacije o voznim redovima i linijama. Svaka stanica ima samoposlužni kiosk na kojem putnik može samostalno kupiti kartu i pronaći najkraću rutu do željenog odredišta.
 
 Komunikacijski protokoli koji se koriste uključuju TCP/IP za razmjenu podataka preko interneta. Ova standardizacija omogućuje pouzdanu i učinkovitu komunikaciju između različitih dijelova sustava.
 
 Sučelja između GPVŽ-a i povezanih sustava jasno su definirana. To uključuje sučelje između GPVŽ-a i senzora za brojanje putnika, sučelje između GPVŽ-a i interneta i mreža za komunikaciju i razmjenu podataka, sučelje između GPVŽ-a i GPS-a za praćenje lokacije autobusa, i sučelje između GPVŽ-a i računala za pristup sustavu i izmjenu podataka.
-
-U zaključku, GPVŽ je složen softverski sustav koji se integrira s različitim tehnologijama i sustavima kako bi pružio učinkovitu i korisnu uslugu za organizaciju gradskog prijevoza. Njegova sposobnost da se integrira s različitim tehnologijama i sustavima čini ga fleksibilnim i prilagodljivim rješenjem za izazove modernog urbanog prijevoza.
 
 ### 2.2. Funkcije proizvoda
 
