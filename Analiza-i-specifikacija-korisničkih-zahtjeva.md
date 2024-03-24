@@ -65,7 +65,7 @@ U **petom poglavlju**, vizualiziramo način na koji korisnici interagiraju s GPV
 
 GPVŽ je integrirano softversko rješenje koje služi za organizaciju gradskog prijevoza. Iako je samostalno u svojoj funkcionalnosti, ono je duboko integrirano s različitim povezanim sustavima i tehnologijama kako bi pružilo sveobuhvatnu i kvalitetnu uslugu.
 
-Sustav je povezan sa senzorima za brojanje putnika u autobusu, omogućujući praćenje broja putnika u stvarnom vremenu. GPVŽ je također povezan s internetom i mrežama, omogućujući komunikaciju i razmjenu podataka u stvarnom vremenu. Ova povezanost omogućuje ažuriranje informacija o voznim redovima, linijama i vozilima u stvarnom vremenu.
+Sustav je povezan sa senzorima za brojanje putnika u autobusu, omogućujući praćenje broja putnika u stvarnom vremenu. GPVŽ je također povezan s internetom i mrežama, omogućujući komunikaciju i razmjenu podataka u stvarnom vremenu. Ova povezanost omogućuje ažuriranje informacija o voznim redovima, linijama i vozilima u stvarnom vremenu. Također je povezan sa sustavom uređaja za očitavanje i odobravanje karata (nadoplativim, višemjesečnim i godišnjim) te se komunikacija kartice i uređaja odvija uz pomoć radiosignala (NFC).
 
 GPVŽ koristi vlastite baze podataka (DBMS) za pohranu i obradu informacija. Ove baze podataka sadrže informacije o voznim redovima, linijama, vozilima, zaposlenicima i putnicima. Sustav također koristi GPS tehnologiju za praćenje lokacije autobusa. Ova integracija omogućuje korisnicima da u stvarnom vremenu prate lokaciju vozila.
 
@@ -76,6 +76,15 @@ Komunikacijski protokoli koji se koriste uključuju TCP/IP za razmjenu podataka 
 Sučelja između GPVŽ-a i povezanih sustava jasno su definirana. To uključuje sučelje između GPVŽ-a i senzora za brojanje putnika, sučelje između GPVŽ-a i interneta i mreža za komunikaciju i razmjenu podataka, sučelje između GPVŽ-a i GPS-a za praćenje lokacije autobusa, i sučelje između GPVŽ-a i računala za pristup sustavu i izmjenu podataka.
 
 ### 2.2. Funkcije proizvoda
+
+* 
+*
+*
+*
+*
+*
+*
+*
 
 ### 2.3. Karakteristike korisnika
 
