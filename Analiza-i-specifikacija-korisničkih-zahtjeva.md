@@ -252,35 +252,35 @@ Sve informacije pohranjene u sustavu su sigurno zaštićene. Sustav slijedi odre
 
 ### 5.1. Skica početnog zaslona
 
-[Početni zaslon](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%204.png)
+![Početni zaslon](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%204.png)
 
 ### 5.2. Skica zaslona za registraciju
 
-[Registracija](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%206.png)
+![Registracija](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%206.png)
 
 ### 5.3. Skica zaslona za prijavu
 
-[Prijava](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%205.png)
+![Prijava](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%205.png)
 
 ### 5.4. Skica početnog zaslona uloge _zaposlenik_
 
-[Zaposlenik](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%207.png)
+![Zaposlenik](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%207.png)
 
 ### 5.5. Skica zaslona za upravljanje vozilima
 
-[vozila](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%208.png)
+![Vozila](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%208.png)
 
 ### 5.6. Skica zaslona za upravljanje stanicama
 
-[stanice](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%209.png)
+![Stanice](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%209.png)
 
 ### 5.7. Skica zaslona za upravljanje autobusnim linijama
 
-[linije](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2010.png)
+![Linije](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2010.png)
 
 ### 5.7. Skica zaslona za upravljanje voznim redovima
 
-[voznired](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2011.png)
+![Vozni red](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2011.png)
 
 
 
