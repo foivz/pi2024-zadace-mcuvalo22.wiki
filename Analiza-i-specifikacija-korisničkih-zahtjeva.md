@@ -33,7 +33,7 @@ Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin don
 * **Senzori** - Uređaji koji detektiraju ili mjere fizičke svojstva i signale te ih pretvaraju u čitljive podatke. U kontekstu GPVŽ-a, senzori će se koristiti za praćenje broja putnika u vozilima.
 * **Autobusna stanica** - posebno izgrađena i/ili označena prometna površina određena za zaustavljanje autobusa, koja omogućava sigurni ulazak, odnosno izlazak putnika u/iz vozila
 * **Javni prijevoz** - cestovni prijevoz putnika ili tereta koji je pod istim uvjetima dostupan svim korisnicima prijevoznih usluga i koji se obavlja u komercijalne svrhe, radi ostvarenja dobiti od strane prijevoznika
-* ** Jedinstvena vozna karta** - vozna karta koja putniku omogućava korištenje javnog linijskog prijevoza putnika u različitim granama prometa na području Republike Hrvatske, koji obavljaju različiti prijevoznici s različitim prijevoznim sredstvima, u okviru tarifne unije ili drugih oblika integriranog prijevoza putnika
+* **Jedinstvena vozna karta** - vozna karta koja putniku omogućava korištenje javnog linijskog prijevoza putnika u različitim granama prometa na području Republike Hrvatske, koji obavljaju različiti prijevoznici s različitim prijevoznim sredstvima, u okviru tarifne unije ili drugih oblika integriranog prijevoza putnika
 * **Linija** - relacija (kod direktnog prijevoza) ili skup relacija (kod ekspresnog i putničkog prijevoza) obavljanja prijevoza putnika u cestovnom prometu od početnog do završnog autobusnog kolodvora, putničkog terminala, odnosno autobusnog stajališta, na kojoj se prevoze putnici po registriranom i objavljenom voznom redu s jednim ili više polazaka
 * **Putnik** - osoba koju prijevoznik prevozi uz naknadu javnim prijevozom ili bez naknade prijevozom za vlastite ili osobne potrebe, s vozilom kojim se obavlja neki od oblika prijevoza putnika definiranih ovim Zakonom
 * **Prijevoz u cestovnom prometu** - svaki prijevoz putnika ili tereta, uključujući i vožnju praznog ili nenatovarenog vozila u vezi s tim prijevozom
@@ -77,14 +77,18 @@ Sučelja između GPVŽ-a i povezanih sustava jasno su definirana. To uključuje 
 
 ### 2.2. Funkcije proizvoda
 
-* 
-*
-*
-*
-*
-*
-*
-*
+Budući korisnici softverskog rješenja GPVŽ-a očekuju od softvera sljedeće mogućnosti:
+
+* Ograničavanje pristupa sustavu - registracija i prijava u sustav
+* Definiranje vozila u voznom parku, autobusnih stanica, autobusnih linija i voznog reda
+* Ispis linija u dolasku i vremena čekanja na svakoj stanici
+* Prikaz cijelog voznog reda na stanici za sve linije koje prolaze tom stanicom
+* Putnik može kupiti voznu kartu na samoposlužnom kiosku
+* Putnik na samoposlužnom kiosku odabire željeno odredište i sustav ga uputi najbržom linijom, prikaže moguća presjedanja i vrijeme trajanja vožnje
+* Sustav može prikazati trenutnu lokaciju svakog autobusa
+* Sustav može strukturirano ispisati unesena vozila, autobusne stanice, autobusne linije i vozne redove
+* Sustav može komunicirati s uređajima za odobravanje karata postavljenim unutar vozila 
+* Sustav može u svakom trenutku prikazati točan broj putnika u svakom vozilu komunikacijom sa senzorima postavljenim iznad svih vrata svakog vozila
 
 ### 2.3. Karakteristike korisnika
 
