@@ -101,6 +101,16 @@ Alternativni procesi | (1) Kao i standardni proces <br/> (2’) Ako aplikacija n
 ![Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/40da5e8c112552e704b446847ac89c79f23f9474/Documentation/Dijagram%20slijeda%20UC2.png)
 *9. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
+Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između *_Zaposlenika_*, *_Potprograma za prikaz i ispis podataka_*, *_Sustava_* i *_BazePodataka_*.
+
+*_Zaposlenik_* predstavlja korisnika sustava, u ovom slučaju zaposlenika koji koristi aplikaciju. Zaposlenik je taj koji pokreće interakciju s potprogramom za prikaz i ispis podataka. Zaposlenik je označen stereotipom “actor” jer inicira i sudjeluje u slučaju korištenja.
+
+*_Potprogram za prikaz i ispis podataka_* predstavlja sučelje između Zaposlenika i Sustava. Služi kao sredstvo za slanje zahtjeva i prikazivanje podataka. Ovaj entitet označen je stereotipom “boundary” jer predstavlja granicu između korisnika (Zaposlenika) i sustava.
+
+*_Sustav_* predstavlja sam sustav koji obrađuje podatke koje Zaposlenik unosi putem *_Potprograma za prikaz i ispis podataka_*. Sustav provjerava ispravnost primljenih podataka, a zatim ih šalje potprogramu koji ih prikazuje korisniku. Sustav je označen stereotipom “control” jer upravlja tijekom interakcije i koordinira druge objekte uključene u slučaj korištenja.
+
+*_BazaPodataka_* predstavlja spremište podataka gdje su pohranjeni svi podaci. *_BazaPodataka_* je označena stereotipom “entity” jer predstavlja podatkovni resurs u slučaju korištenja.
+
 
 ### 2.2.4. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
