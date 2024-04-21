@@ -147,9 +147,15 @@ Sustav predstavlja sam sustav koji obrađuje podatke koje Zaposlenik zatraži iz
 ![Dijagram klasa](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/aeed8c004caa6e360f7e22ca4f8b52c54b106948/Documentation/DijagramKlasa.png)
 *13. Ukupni dijagram klasa*
 
+Kompletan dijagram klasa sastoji se od ukupno 5 klasa: Zaposlenik, Potprogram za prikaz i ispis podataka, BazaPodataka, Sustav, BazaPodataka i Obrazac za manipulaciju podacima.
+
+Sustav može slati i čitati podatke iz baze podataka, kao i iz potprograma za prikaz i ispis podataka i obrasca za manipulaciju podacima.
 
 ## 2.4. Kompletan model podataka (ERA dijagram)
 
 ![Era model](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/bc1bcc2cc7ebcfd6421bc72cfa6a08be560c2421/Documentation/Era%20model.png) <br/>
-*14. Ukupni dijagram klasa*
+*14. Kompletan model podataka*
+
+Na ERA modelu prikazane su četiri entiteta: “Zaposlenik”, “Obrazac za manipulaciju podacima”, “Potprogram za prikaz i ispis podataka” i “BazaPodataka”.
+
 
