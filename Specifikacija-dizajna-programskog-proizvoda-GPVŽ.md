@@ -126,7 +126,7 @@ Dijagram aktivnosti prikazuje korisnika koji pristupa potprogramu i odabire poda
 ### 2.2.5. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
 ![Dijagram klasa UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/6f1e0b2386ab0bc41f8d93fce034ec9e923bd314/Documentation/Dijagram%20klasas%20UC2.png)
-*11. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
+*11. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
 ## 2.3. Kompletan dijagram klasa
 
