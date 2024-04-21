@@ -114,8 +114,8 @@ Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između *_Za
 
 ### 2.2.4. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
-![Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/23c442489c40ef871e95ba80f50170a2fc5829f2/Documentation/Dijagram%20aktivnosti%20UC2.png)
-*10. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
+![Dijagram aktivnosti UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/23c442489c40ef871e95ba80f50170a2fc5829f2/Documentation/Dijagram%20aktivnosti%20UC2.png)
+*10. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
 
 
