@@ -74,7 +74,15 @@ Na kraju procesa, sustav šalje poruku korisniku o uspješnosti ili neuspješnos
 ### 2.1.5. Dijagram klasa - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ![Dijagram klasa UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/2e0fc5018c3aa0fca1e0744e6e7e47eddc9b01c5/Documentation/Dijagram%20klasa%20UC1.png)
-*8. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
+*8. Dijagram klasa - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
+
+Zaposlenik predstavlja korisnika sustava, u ovom slučaju zaposlenika koji koristi aplikaciju. Ima atribute kao što su ime, prezime, korisničko ime, lozinka i id zaposlenika. Također sadrži metode za ažuriranje podataka o autobusu, stanicama i vozačima.
+
+Obrazac za manipulaciju podacima predstavlja sučelje između korisnika i sustava. Sadrži atribute koji se odnose na broj obrazaca, datum i vreme, id zaposlenika te boolean atribut za ispis podataka. Metoda unutar ove klase omogućava prikaz podataka o autobusu, liniji stanica te vozačima.
+
+Sustav predstavlja sam sustav koji obrađuje podatke koje Zaposlenik unosi putem Obrasca za manipulaciju podacima. Iako nema atributa, ima metode poput ‘PretraziBP()’, ‘UveziBP()’, i ‘korime_sifra()’ koje omogućavaju interakciju sa bazom podataka.
+
+BazaPodataka predstavlja spremište podataka. Uključuje dodatne informacije specifične za bazu podataka poput bus-a, linija itd. Postoji veza između svih triju klasa koje omogućavaju prenos informacija između njih. Ova klasa predstavlja podatkovni resurs u slučaju korištenja.
 
 ## 2.2. Specifikacija slučaja korištenja <naziv UC2>
 
@@ -127,13 +135,13 @@ Dijagram aktivnosti prikazuje korisnika koji pristupa potprogramu i odabire poda
 ![Dijagram klasa UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/6f1e0b2386ab0bc41f8d93fce034ec9e923bd314/Documentation/Dijagram%20klasas%20UC2.png)
 *12. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
-Klasa “Zaposlenik” ima atribute kao što su ime, prezime, korisničko ime, lozinka i id zaposlenika. Također sadrži metode za ažuriranje podataka o autobusima, stanicama, voznim redovima i linijama. Ova klasa predstavlja korisnika sustava, u ovom slučaju zaposlenika koji koristi aplikaciju.
+Zaposlenik predstavlja korisnika sustava, u ovom slučaju zaposlenika koji koristi aplikaciju. Ima atribute kao što su ime, prezime, korisničko ime, lozinka i id zaposlenika. Također sadrži metode za ispis podataka o autobusu, liniji, stanici i voznim redovima.
 
-Klasa “Potprogram za prikaz i ispis podataka” sadrži atribute koji se odnose na broj obrazaca, datum i vreme, id zaposlenika te boolean atribut za ispis podataka. Metoda unutar ove klase omogućava prikaz podataka o autobusu, liniji stanica te vozačima. Ova klasa predstavlja sučelje između korisnika i sustava.
+Potprogram za prikaz i ispis podataka predstavlja sučelje između korisnika i sustava. Sadrži atribute koji se odnose na broj obrazaca, datum i vrijeme, id zaposlenika. Metoda unutar ove klase omogućava ispis podataka o autobusu, liniji, stanici i voznim redovima.
 
-Klasa "Sustav" sadrži metode za pretraživanje i uvoženje podataka u Bazu podataka. Također sadrži metode za provjeru korisničkog imena i šifre te metodu za generiranje strukturiranog ispisa prikupljenih informacija.
+BazaPodataka predstavlja spremište podataka gdje se pohranjuju svi podaci. Iako nema atributa, postoji veza između svih triju klasa koje omogućavaju prenos informacija između njih. Ova klasa predstavlja podatkovni resurs u slučaju korištenja.
 
-Klasa “BazaPodataka” ima slične atribute kao klasa “Zaposlenik”, ali uključuje dodatne informacije specifične za bazu podataka poput bus-a, linija itd. Postoji veza između svih triju klasa koje omogućavaju prenos informacija između njih. Ova klasa predstavlja spremište podataka gdje se pohranjuju svi podaci.
+Sustav predstavlja sam sustav koji obrađuje podatke koje Zaposlenik zatraži iz baze podataka, priprema ih za ispis te ukoliko zaposlenik uoči grešku u ispisanim podacima ima mogućnost da iste ispravi te ih sustav ponovno sprema u bazu.
 
 ## 2.3. Kompletan dijagram klasa
 ![Dijagram klasa](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/aeed8c004caa6e360f7e22ca4f8b52c54b106948/Documentation/DijagramKlasa.png)
