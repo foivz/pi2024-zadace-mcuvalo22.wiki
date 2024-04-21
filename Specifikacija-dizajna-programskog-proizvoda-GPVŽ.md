@@ -39,6 +39,8 @@ Alternativni procesi | (1-5) Kao i standardni proces
 
 ### 2.1.4. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
+![Dijagram aktivnosti UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/ff54b66e2538ef040545be00068e28ff55a9fc9d/Documentation/Dijagram%20aktivnosti%20UC1.png)
+
 ### 2.1.5. Dijagram klasa - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ## 2.2. Specifikacija slučaja korištenja <naziv UC2>
