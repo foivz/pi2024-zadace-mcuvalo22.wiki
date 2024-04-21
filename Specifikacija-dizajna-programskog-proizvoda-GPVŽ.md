@@ -1,7 +1,7 @@
 # 2. Opis slučajeva korištenja
 
 ![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/05a16671d827c4dda446caad0d3d095f0780daf9/Documentation/Dijagram%20slu%C4%8Dajeva%20kori%C5%A1tenja.png)
-1. Dijagram slučajeva korištenja
+*1. Dijagram slučajeva korištenja*
 
 U prikazanom dijagramu nalaze se svi prioritetni funkcionalni zahtjevi: 
 
