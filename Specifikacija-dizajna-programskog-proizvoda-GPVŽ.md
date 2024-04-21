@@ -90,13 +90,17 @@ Stanje sustava nakon pojave iznimke | Aplikacija prikazuje poruku o grešci i nu
 Standardni proces | (1) Zaposlenik odabire opciju za generiranje ispisa <br/> (2) Aplikacija prikuplja potrebne informacije iz baze podataka <br/> (3) Aplikacija generira strukturirani ispis informacija <br/> (4) Aplikacija prikazuje generirani ispis zaposleniku <br/> (5) Zaposlenik pregledava ispis i potvrđuje točnost informacija <br/> (6) Aplikacija sprema potvrdu zaposlenika i ažurira status ispisa
 Alternativni procesi | (1) Kao i standardni proces <br/> (2’) Ako aplikacija ne može prikupiti potrebne informacije, prikazuje poruku o grešci i nudi zaposleniku mogućnost ponovnog pokretanja procesa <br/>   (3-4) Kao i standardni proces <br/> (5’) Ako zaposlenik identificira pogreške u ispisu, može inicirati proces ispravka podataka <br/> (6) Kao i standardni proces
 
-### 2.2.2. Skice ekrana uključenih u UC1
+### 2.2.2. Skice ekrana uključenih u - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
-### 2.2.3. Dijagram slijeda UC1
+### 2.2.3. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
-### 2.2.4. Dijagram aktivnosti UC1
+![Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/40da5e8c112552e704b446847ac89c79f23f9474/Documentation/Dijagram%20slijeda%20UC2.png)
+*9. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
-### 2.2.5. Dijagram klasa UC1
+
+### 2.2.4. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
+
+### 2.2.5. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
 ## 2.3. Kompletan dijagram klasa
 
