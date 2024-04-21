@@ -18,6 +18,19 @@ Prijava u sustav (FZ-2) uključuje Registracija u sustav (FZ-1) te između imamo
 
 ### 2.1.1. Detaljna specifikacija - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
+Naziv | Opis
+------|--------- 
+Naziv | Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda
+Kratki opis | Proces u kojem se manipulira podacima o vozilima, lokacijama autobusnih stanica, rutama autobusnih linija i voznim redovima za optimalno funkcioniranje javnog prijevoza.
+Sudionici | Zaposlenici, Putnici
+Okidači | Potreba za organizacijom ili reorganizacijom mreže javnog prijevoza.
+Preduvjet | Postojanje flote vozila i infrastrukture za podršku operacijama javnog prijevoza.
+Stanje sustava nakon uspješnog izvršenja | Vozila su definirana; Autobusne stanice su locirane i opremljene; Autobusne linije su planirane; Vozni redovi su postavljeni i dostupni putnicima.
+Iznimke | Nepredviđeni događaji koji mogu utjecati na planiranu rutu ili vožnju poput vremenskih uvjeta ili nesreća.
+Stanje sustava nakon pojave iznimke | NRevizija i prilagodba planova ruta, voznih redova ili operacija vozila kako bi se odgovorilo na iznimke.
+Standardni proces | (1) Analiza potreba za transportom <br/> (2) Odabir vozila prema specifikacijama <br/> (3) Identifikacija lokacija autobusnih stanica <br/> (4) Planiranje ruta autobusnih linija <br/> (5) Izrada voznih redova <br/> (6) Komunikacija informacija putnicima <br/>
+Alternativni procesi | Prilagodbe u slučaju promjena u uvjetima prometa, dostupnosti vozila ili drugim nepredviđenim okolnostima.
+
 ### 2.1.2. Skice ekrana uključenih u - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ### 2.1.3. Dijagram slijeda - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
