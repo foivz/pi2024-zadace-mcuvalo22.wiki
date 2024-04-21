@@ -117,7 +117,7 @@ Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između *_Za
 ![Dijagram aktivnosti UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/23c442489c40ef871e95ba80f50170a2fc5829f2/Documentation/Dijagram%20aktivnosti%20UC2.png)
 *10. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
-
+Dijagram aktivnosti prikazuje korisnika koji pristupa potprogramu i odabire podatke za ispis. Sustav povlači tražene podatke iz baze i prikazuje ih korisniku. Sustav provjerava jesu li podaci ispravni. Ako nisu, korisniku se omogućuje ispravak podataka putem otvorene forme. Ako jesu, datoteka se sprema za ispis. 
 
 ### 2.2.5. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
