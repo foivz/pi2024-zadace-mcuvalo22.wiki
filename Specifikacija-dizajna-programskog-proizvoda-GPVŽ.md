@@ -38,11 +38,15 @@ Alternativni procesi | (1-5) Kao i standardni proces
 ![Dijagram slijeda UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/287601b1c85aee454ab8885cd3619cd2788d349a/Documentation/Dijagram%20slijeda%20UC1.png)
 *3. Dijagram slijeda Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
 
-Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između “Zaposlenika”, “Obrasca za manipulaciju podacima” i “BazePodataka”.
+Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između *_Zaposlenika_*, *_Obrasca za manipulaciju podacima_*, *_Sustava_* i *_BazePodataka_*.
 
-U ovom konkretnom slučaju korištenja, “FormaUnosa” predstavlja sučelje između sustava i “Zaposlenika”, te joj dodjeljujemo stereotip granice. “Unositelj” možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole (engl. control). “SmještajnaJedinica” dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu podataka unositi nove smještajne jedinice.
+*_Zaposlenik_* predstavlja korisnika sustava, u ovom slučaju zaposlenika koji koristi aplikaciju. Zaposlenik je taj koji pokreće interakciju s obrascem za manipulaciju podacima. Zaposlenik je označen stereotipom “actor” jer inicira i sudjeluje u slučaju korištenja.
 
-Interakcija započinje tako što “Zaposlenik” u “FormaUnosa” unosi nove podatke o smještajnoj jedinici. “Unositelj” preuzima unesene podatke i provjerava njihovu ispravnost. Ako je unos neispravan, “FormaUnosa” će prikazati poruku o neispravnosti podataka. Inače, “Unositelj” će stvoriti nove smještajne jedinice na osnovu preuzetih podataka i pohraniti u spremište podataka “SmještajnaJedinica”.
+*_Obrazac za manipulaciju podacima_* predstavlja sučelje između Zaposlenika i Sustava. Služi kao sredstvo za unos i ažuriranje podataka. Ovaj entitet označen je stereotipom “boundary” jer predstavlja granicu između korisnika (Zaposlenika) i sustava.
+
+*_Sustav_* predstavlja sam sustav koji obrađuje podatke koje Zaposlenik unosi putem *_Obrasca za manipulaciju podacima_*. Sustav provjerava ispravnost podataka, a zatim ih sprema u bazu podataka. Sustav je označen stereotipom “control” jer upravlja tijekom interakcije i koordinira druge objekte uključene u slučaj korištenja.
+
+*_BazaPodataka_* predstavlja spremište podataka gdje se pohranjuju svi podaci. *_BazaPodataka_* je označena stereotipom “entity” jer predstavlja podatkovni resurs u slučaju korištenja.
 
 ### 2.1.4. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
