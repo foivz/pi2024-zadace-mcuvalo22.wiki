@@ -29,7 +29,7 @@ Stanje sustava nakon uspješnog izvršenja | Informacije o vozilima, stanicama, 
 Iznimke | Greške u unosu podataka, tehničke poteškoće s aplikacijom
 Stanje sustava nakon pojave iznimke | Aplikacija prikazuje poruku o grešci i nudi mogućnosti za ispravak.
 Standardni proces | (1) Zaposlenik se prijavljuje u aplikaciju <br/> (2) Zaposlenik odabire opciju za definiranje vozila, stanica, linija ili voznih redova <br/> (3) Zaposlenik unosi ili ažurira informacije <br/> (4) Zaposlenik potvrđuje unesene promjene <br/> (5) Aplikacija sprema promjene i ažurira bazu podataka
-Alternativni procesi | (1-2) Kao i standardni proces <br/> (3’) Ako zaposlenik napravi grešku prilikom unosa, može ispraviti informacije prije potvrde <br/> (4-5) Kao i standardni proces 
+Alternativni procesi | (1-5) Kao i standardni proces
 
 ### 2.1.2. Skice ekrana uključenih u - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
