@@ -29,7 +29,7 @@ Stanje sustava nakon uspješnog izvršenja | Informacije o vozilima, stanicama, 
 Iznimke | Greške u unosu podataka, tehničke poteškoće s aplikacijom
 Stanje sustava nakon pojave iznimke | Aplikacija prikazuje poruku o grešci i nudi mogućnosti za ispravak.
 Standardni proces | (1) Zaposlenik se prijavljuje u aplikaciju <br/> (2) Zaposlenik odabire opciju za definiranje vozila, stanica, linija ili voznih redova <br/> (3) Zaposlenik unosi ili ažurira informacije <br/> (4) Zaposlenik potvrđuje unesene promjene <br/> (5) Aplikacija sprema promjene i ažurira bazu podataka
-Alternativni procesi | (3’) Ako zaposlenik napravi grešku prilikom unosa, može ispraviti informacije prije potvrde <br/> (4’) Ako zaposlenik nije siguran u unesene informacije, može odabrati opciju za spremanje kao skicu i nastaviti kasnije
+Alternativni procesi | (1-2) Kao i standardni proces <br/> (3’) Ako zaposlenik napravi grešku prilikom unosa, može ispraviti informacije prije potvrde <br/> (4’) Ako zaposlenik nije siguran u unesene informacije, može odabrati opciju za spremanje kao skicu i nastaviti kasnije <br/> (5) Kao i standardni proces 
 
 ### 2.1.2. Skice ekrana uključenih u - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
@@ -54,7 +54,7 @@ Stanje sustava nakon uspješnog izvršenja | Aplikacija prikazuje poruku o greš
 Iznimke | Greške u generiranju ispisa, tehničke poteškoće s aplikacijom
 Stanje sustava nakon pojave iznimke | Aplikacija prikazuje poruku o grešci i nudi mogućnosti za ispravak.
 Standardni proces | (1) Zaposlenik se prijavljuje u aplikaciju <br/> (2) Zaposlenik odabire opciju za generiranje ispisa <br/> (3) Aplikacija prikuplja potrebne informacije iz baze podataka <br/> (4) Aplikacija generira strukturirani ispis informacija <br/> (5) Aplikacija prikazuje generirani ispis zaposleniku <br/> (6) Zaposlenik pregledava ispis i potvrđuje točnost informacija <br/> (7) Aplikacija sprema potvrdu zaposlenika i ažurira status ispisa
-Alternativni procesi | (3’) Ako aplikacija ne može prikupiti potrebne informacije, prikazuje poruku o grešci i nudi zaposleniku mogućnost ponovnog pokretanja procesa <br/> (4’) Ako generiranje ispisa ne uspije, aplikacija prikazuje poruku o grešci i nudi zaposleniku mogućnost ponovnog pokretanja procesa <br/> (6’) Ako zaposlenik identificira pogreške u ispisu, može inicirati proces ispravka podataka
+Alternativni procesi | (1-2) Kao i standardni proces <br/> (3’) Ako aplikacija ne može prikupiti potrebne informacije, prikazuje poruku o grešci i nudi zaposleniku mogućnost ponovnog pokretanja procesa <br/> (4’) Ako generiranje ispisa ne uspije, aplikacija prikazuje poruku o grešci i nudi zaposleniku mogućnost ponovnog pokretanja procesa <br/>  (5) Kao i standardni proces <br/> (6’) Ako zaposlenik identificira pogreške u ispisu, može inicirati proces ispravka podataka <br/> (7) Kao i standardni proces
 
 ### 2.2.2. Skice ekrana uključenih u UC1
 
