@@ -36,10 +36,18 @@ Alternativni procesi | (1-5) Kao i standardni proces
 ### 2.1.3. Dijagram slijeda - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ![Dijagram slijeda UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/287601b1c85aee454ab8885cd3619cd2788d349a/Documentation/Dijagram%20slijeda%20UC1.png)
+*3. Dijagram slijeda Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
+
+Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između “Zaposlenika”, “Obrasca za manipulaciju podacima” i “BazePodataka”.
+
+U ovom konkretnom slučaju korištenja, “FormaUnosa” predstavlja sučelje između sustava i “Zaposlenika”, te joj dodjeljujemo stereotip granice. “Unositelj” možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole (engl. control). “SmještajnaJedinica” dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu podataka unositi nove smještajne jedinice.
+
+Interakcija započinje tako što “Zaposlenik” u “FormaUnosa” unosi nove podatke o smještajnoj jedinici. “Unositelj” preuzima unesene podatke i provjerava njihovu ispravnost. Ako je unos neispravan, “FormaUnosa” će prikazati poruku o neispravnosti podataka. Inače, “Unositelj” će stvoriti nove smještajne jedinice na osnovu preuzetih podataka i pohraniti u spremište podataka “SmještajnaJedinica”.
 
 ### 2.1.4. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ![Dijagram aktivnosti UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/ff54b66e2538ef040545be00068e28ff55a9fc9d/Documentation/Dijagram%20aktivnosti%20UC1.png)
+*3. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
 
 ### 2.1.5. Dijagram klasa - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
