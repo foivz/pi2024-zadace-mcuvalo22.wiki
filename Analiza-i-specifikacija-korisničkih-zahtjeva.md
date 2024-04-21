@@ -17,13 +17,13 @@ broj putnika se oslanja na gradski prijevoz kako bi na vrijeme stigli na posao, 
 te kako bi obavili različite obveze u gradu. U skladu s tim, planiramo razviti potpuno novo softversko rješenje, pod nazivom GPVŽ, koje će podići standard usluge koju pruža naručitelj (Gradski autobusi Varaždin).
 
 **Modernizacija vozila:**
-GPVŽ će modernizirati postojeći sustav nadogradnjom vozila. Na sva vrata vozila postavit će se senzori i GPS te će putnici i zaposlenici putem aplikacije moći pratiti točan broj putnika u svakom vozilu, te posljednju stanicu na kojoj je vozilo bilo, te očekivano vrijeme dolaska na njihovu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
+GPVŽ će modernizirati postojeći sustav nadogradnjom vozila. Na sva vrata vozila postavit će se senzori i GPS te će putnici i zaposlenici putem softverskog rješenja i info-ekrana moći pratiti točan broj putnika u svakom vozilu, posljednju stanicu na kojoj je vozilo bilo, te očekivano vrijeme dolaska na pojedinu stanicu. Dodatno, vrijeme ukrcavanja bit će ubrzano korištenjem uređaja na ulazu u vozilo za brzo očitavanje i odobravanje karata.
 
 **Modernizacija stanica:**
 Putnici će imati mogućnost samostalne kupnje karata na kioscima, uz prikaz najbrže linije, mogućih presjedanja i najbliže stanice za željeno odredište. Na samim stanicama bit će vidljivo vrijeme dolaska sljedećeg vozila i informacije o liniji. Na svakoj stanici će se dodati ekran koji prikazuje jasan vozni red za sve linije koje prolaze tom stanicom.
 
 **Automatizacija procesa:**
-Umjesto ručnog definiranja vozila, stanica, autobusnih linija i voznog reda, novi softver omogućit će zaposlenicima jednostavno definiranje svih elemenata, te pregled svih informacija unutar aplikacije. Zaposlenici će definirane vozne redove putem softverskog rješenja jednostavno moći isprintati.
+Umjesto ručnog definiranja vozila, stanica, autobusnih linija i voznog reda, novi softver omogućit će zaposlenicima jednostavno definiranje svih elemenata, te pregled svih informacija unutar programskog rješenja. Zaposlenici će definirane vozne redove putem softverskog rješenja jednostavno moći isprintati.
 
 Ovaj sveobuhvatan pristup modernizaciji poduzeća Gradski autobusi Varaždin donijet će poboljšanja koja će biti od koristi svim korisnicima usluge, čineći gradski prijevoz ugodnijim i učinkovitijim za sve.
 
@@ -98,23 +98,23 @@ Budući korisnici softverskog rješenja GPVŽ-a očekuju od softvera sljedeće m
 
 ### 2.3. Karakteristike korisnika
 
-Korisnici koji će koristiti GPVŽ se po razini prava dijele u dvije grupe - _putnik_ i _zaposlenik_. Od svakog korisnika će se tražiti registracija u sustav, te prijava kod sljedećih pristupa sustavu. Za korištenje samoposlužnih kioska na stanici neće biti potrebna prijava.
+Korisnici koji će koristiti GPVŽ se po razini prava dijele u dvije grupe - _putnik_ i _zaposlenik_. Od svakog zaposlenika će se tražiti registracija u sustav, te prijava kod sljedećih pristupa sustavu. A za korisnike s ulogom _putnik_ pristup sustavu je slobodan, tj. za korištenje samoposlužnih kioska na stanici neće biti potrebna prijava.
 
-Uloga _putnik_ je uloga s nižom razinom prava, nakon pristupa sustavu dopušten je pregled autobusa koji trenutno prometuju, broj putnika u odabranom autobusu, posljednja stanica na kojoj je autobus bio, te pregled autobusnih linija i voznog reda. Budući da većinu grupe uloge _putnik_ čine penzioneri srednje-niske računalne i tehničke pismenosti aplikacija mora biti jednostavna i pristupačna.
+Uloga _putnik_ je uloga sa slobodnim pristupom sustavu (putem kioska), nakon pristupa sustavu dopušten je pregled autobusa koji trenutno prometuju, broj putnika u odabranom autobusu, posljednja stanica na kojoj je autobus bio, te pregled autobusnih linija i voznog reda. Budući da većinu grupe uloge _putnik_ čine penzioneri srednje-niske računalne i tehničke pismenosti kiosk i prikaz podataka na info-ekranima mora biti jasan i jednostavan.
  
 Uloga _zaposlenik_ je uloga s višom razinom prava, nakon pristupa sustavu dopušteno je izmjenjivati listu vozila, listu stanica, autobusne linije i definiranje voznih redova korištenjem ranije unesenih podataka. Sve podatke mogu i pregledati. Moguć je pregled svih autobusnih linija koje trenutno prometuju i broj putnika unutar istih. Moguća je izmjena podataka na info-panelima na autobusnim stanicama. Ulogu _zaposlenik_ čini grupa srednje-visoke računalne i tehničke pismenosti.
 
 ### 2.4. Ograničenja
 
-Prilagodba zakonskim propisima kao što su GDPR i fiskalizacija iziskuje pažljivo planiranje sigurnosti softverskog rješenja. Nadalje, optimizacija za ograničene resurse poput baterije i memorije mobilnih uređaja je bitna za učinkovito funkcioniranje. Integracija s postojećim sustavima za plaćanje i GPS praćenje zahtjeva temeljito testiranje i prilagodbu za kompatibilnost. 
+Prilagodba zakonskim propisima kao što su GDPR i fiskalizacija iziskuje pažljivo planiranje sigurnosti softverskog rješenja. Integracija s postojećim sustavima za plaćanje i GPS praćenje zahtjeva temeljito testiranje i prilagodbu za kompatibilnost. 
 
-Visoka razina sigurnosti je ključna, osobito u obradi osjetljivih podataka korisnika prilikom obavljanja online kupnje. Konačno, postizanje visoke pouzdanosti i stabilnosti aplikacije zahtijeva primjenu najboljih praksi u programiranju, modeliranju i testiranju softvera, s tim da naručitelj nije postavio specifična ograničenja na metodološki pristup, alate i tehnologiju izrade.
+Visoka razina sigurnosti je ključna, osobito u obradi osjetljivih podataka korisnika prilikom obavljanja online kupnje. Konačno, postizanje visoke pouzdanosti i stabilnosti softverskog rješenja zahtijeva primjenu najboljih praksi u programiranju, modeliranju i testiranju softvera, s tim da naručitelj nije postavio specifična ograničenja na metodološki pristup, alate i tehnologiju izrade.
 
 ### 2.5. Pretpostavke i ovisnosti
 
 * Pretpostavlja se da će sva vozila biti opremljena potrebnom hardverskom opremom (senzori, GPS, uređaji za očitavanje karata) koja je potrebna za funkcioniranje sustava.
-* Pretpostavlja se da će sve stanice biti opremljene kioscima za samoposlužnu kupnju karata i ekranima za prikaz voznog reda.
-* Pretpostavlja se da će korisnici imati pristup internetu kako bi mogli koristiti aplikaciju.
+
+* Pretpostavlja se da će kiosci imati pristup internetu kako bi mogli koristiti softversko rješenje.
 * Pretpostavlja se da će zaposlenici biti obučeni za korištenje softverskog rješenja.
 Ovisnosti:
 
@@ -133,21 +133,29 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 1 | FZ-1
 -- | --
-Zahtjev | Sustav će omogućiti registraciju i prijavu u sustav za korisnike s ulogama _putnik_ i _zaposlenik_.
-Obrazloženje | Ograničavanje pristupa sustavu na ovlaštene korisnike je ključno za sigurnost i integritet podataka. Ova funkcionalnost omogućuje korisnicima da se registriraju i prijave u sustav, čime se osigurava da samo ovlašteni korisnici mogu pristupiti određenim funkcionalnostima sustava.
-Način provjere | Upis ispravnih korisničkih podataka treba rezultirati uspješnom autentifikacijom i omogućiti korisniku daljnji rad u sustavu. U slučaju neispravnih korisničkih podataka autentifikacija treba biti neuspješna i neće biti moguć rad u sustavu.
+Zahtjev | Sustav će omogućiti registraciju u sustav.
+Obrazloženje | Ograničavanje pristupa sustavu na ovlaštene korisnike (_zaposlenik_) je ključno za sigurnost i integritet podataka. Ova funkcionalnost omogućuje korisnicima da se registriraju u sustav, čime se osigurava da samo ovlašteni korisnici mogu pristupiti određenim funkcionalnostima sustava.
+Način provjere | Korisnik prvo otvara prozor za registraciju. Zatim, korisnik unosi potrebne podatke kao što su ime, prezime, e-mail i lozinku. Nakon toga, korisnik odabire ulogu zaposlenik, potom potvrđuje registraciju. Sustav zatim provjerava ispravnost unesenih podataka. Ako su podaci ispravni, sustav kreira novi korisnički račun i obavještava korisnika o uspješnoj registraciji. Ako podaci nisu ispravni, sustav obavještava korisnika o grešci i traži ponovni unos podataka.
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
 2 | FZ-2
 -- | --
-Zahtjev | Sustav će omogućiti definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda za korisnike s ulogom _zaposlenik_.
-Obrazloženje | Za učinkovito logistikom potrebno je omogućiti zaposlenicima definiranje vozila, stanica, linija i voznog reda unutar sustava. Ova funkcionalnost omogućuje zaposlenicima da unesu i ažuriraju navedene podatke, te za iste dobiju potvrdu o unošenju i mogućnost pregleda.
-Način provjere | Ručno uneseno vozilo, stanica, autobusna linija i vozni red trebaju biti trajno zapisani i vidljivi unutar sustava.
+Zahtjev | Sustav će omogućiti prijavu u sustav.
+Obrazloženje | Prijavljivanje u sustav je ključno za pristup funkcionalnostima sustava. Ova funkcionalnost omogućuje korisnicima da se prijave u sustav koristeći svoje korisničke podatke stvorene tijekom registracije.
+Način provjere | Korisnik prvo otvara prozor za prijavu. Zatim, korisnik unosi svoje korisničke podatke kao što su e-mail i lozinka. Nakon toga, korisnik potvrđuje prijavu. Sustav zatim provjerava ispravnost unesenih podataka. Ako su podaci ispravni, sustav autentificira korisnika i omogućuje pristup funkcionalnostima sustava. Ako podaci nisu ispravni, sustav obavještava korisnika o grešci i ne omogućuje pristup funkcionalnostima sustava.
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
 3 | FZ-3
+-- | --
+Zahtjev | Sustav će omogućiti definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda.
+Obrazloženje | Za učinkovito logistikom potrebno je omogućiti _zaposlenicima_ definiranje vozila, stanica, linija i voznog reda unutar sustava. Ova funkcionalnost omogućuje zaposlenicima da unesu i ažuriraju navedene podatke, te za iste dobiju potvrdu o unošenju i mogućnost pregleda.
+Način provjere | Ručno uneseno vozilo, stanica, autobusna linija i vozni red trebaju biti trajno zapisani i vidljivi unutar sustava.
+Prioritet [1-5] | 1
+Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
+
+4 | FZ-4
 -- | --
 Zahtjev | Sustav će ispisati linije u dolasku i vremena čekanja istih na svakoj stanici.
 Obrazloženje | Putnici na stanici putem info ekrana trebaju biti informirani o linijama koje dolaze i vremenima čekanja za svaku od navedenih linija. 
@@ -155,7 +163,7 @@ Način provjere | Linije u dolasku i vremena dolaska moraju biti točni i vidlji
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
-4 | FZ-4
+5 | FZ-5
 -- | --
 Zahtjev | Sustav će prikazati vozni red na stanici za sve linije koje staju na tu stanicu
 Obrazloženje | Putnici na stanici putem info ekrana trebaju biti informirani o linijama koje prolaze tom stanicom i voznim redom istih kako bi mogli planirati svoje putovanje.
@@ -163,7 +171,7 @@ Način provjere | Linije definirane za tu stanicu i vozni red definiran za te li
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
-5 | FZ-5
+6 | FZ-6
 -- | --
 Zahtjev | Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku za sve korisnike
 Obrazloženje | Kako bi se olakšala kupnja karata i smanjila kašnjenja (vozači više ne prodaju karte), potrebno je omogućiti putnicima da samostalno kupuju karte na kioscima bez potrebe za interakcijom s osobljem. Za korištenje kioska nije potrebna autentifikacija. Korisnik može odabrati vrstu željene karte te putem POS uređaja istu platiti i primiti otisnutu kartu.
@@ -171,7 +179,7 @@ Način provjere | Kupnja karte na kiosku treba rezultirati ispisom karte. U slu�
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
-6 | FZ-6
+7 | FZ-7
 -- | --
 Zahtjev | Sustav će uputiti putnika najbržom linijom do odredišta, prikazati moguća presjedanja i najbliže stanice za željeno odredište.
 Obrazloženje | Unosom željene lokacije putem samoposlužnog kioska u sustav putnik je informiran o najbržem putu do odredišta odgovarajućom autobusnom linijom, mogućim presjedanjima i najbližim stanicama kako bi uspješno stigao do željenog odredišta.
@@ -179,23 +187,23 @@ Način provjere | Informacije o najbržem putu do odredišta, mogućim presjedan
 Prioritet [1-5] | 2
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
-7 | FZ-7
+8 | FZ-8
 -- | --
-Zahtjev | Sustav će prikazati trenutnu lokaciju svakog autobusa za korisnike s ulogom _putnik_ i _zaposlenik_.
-Obrazloženje | Ova funkcionalnost omogućuje korisnicima da vide gdje se svaki autobus trenutno nalazi kako bi mogli pratiti stanje u prometu i eventualne zastoje na liniji kojom vozilo prometuje.
+Zahtjev | Sustav će prikazati trenutnu lokaciju svakog autobusa.
+Obrazloženje | Ova funkcionalnost omogućuje _zaposleicima_ prikaz trenutne lokacije svakog autobusa kako bi mogli pratiti stanje u prometu i eventualne zastoje na liniji kojom vozilo prometuje.
 Način provjere | Trenutna lokacija svakog autobusa treba biti točna i vidljiva unutar sustava. Provjerit će se točnost prikazanih informacija o lokaciji autobusa.
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
-8 | FZ-8
+9 | FZ-9
 -- | --
-Zahtjev | Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove za korisnike s ulogom _zaposlenik_.
-Obrazloženje | Za učinkovito upravljanje sustavom zaposlenik za potrebe sasanka ima fizičku kopiju zapisa iz sustava o dostupnim vozilima, definiranim stanicama, autobusnim linijama i voznim redovima.
+Zahtjev | Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove.
+Obrazloženje | Za učinkovito upravljanje sustavom _zaposlenik_ za potrebe sastanka ima fizičku kopiju zapisa iz sustava o dostupnim vozilima, definiranim stanicama, autobusnim linijama i voznim redovima.
 Način provjere | Strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove treba biti točan i vidljiv unutar sustava. Provjerit će se točnost generiranog ispisa.
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
-9 | FZ-9
+10 | FZ-10
 -- | --
 Zahtjev | Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
 Obrazloženje | Za validaciju karata potrebno je omogućiti komunikaciju sustava s uređajima za odobravanje karata postavljenim unutar vozila. 
@@ -203,10 +211,10 @@ Način provjere | Provjerit će se može li sustav uspješno komunicirati s ure�
 Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
-10 | FZ-10
+11 | FZ-11
 -- | --
-Zahtjev | Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu za korisnike s ulogama  _zaposlenik_ i _putnik_.
-Obrazloženje | Za praćenje kapaciteta vozila potrebno je znati točan broj putnika u svakom vozilu. Ova funkcionalnost omogućuje zaposlenicima da vide koliko putnika se trenutno nalazi u svakom vozilu te im daje mogućnost vođenja statistike kako bi unaprijedili svoje usluge povećanjem kapaciteta na određenim linijama. Za korisnike uloge _putnik_ ova funkcionalnost daje mogućnost pregleda dostupnog kapaciteta vozila te mogućnost izbjegavanja eventualnih gužvi,
+Zahtjev | Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu.
+Obrazloženje | Za praćenje kapaciteta vozila potrebno je znati točan broj putnika u svakom vozilu. Ova funkcionalnost omogućuje _zaposlenicima_ da vide koliko putnika se trenutno nalazi u svakom vozilu te im daje mogućnost vođenja statistike kako bi unaprijedili svoje usluge povećanjem kapaciteta na određenim linijama.
 Način provjere | Točan broj putnika u svakom vozilu treba biti vidljiv unutar sustava. Provjerit će se točnost prikazanih informacija o broju putnika.
 Prioritet [1-5] | 3
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
@@ -233,20 +241,19 @@ U budućim verzijama softvera bit će realizirani ostali zahtjevi:
 
 ### 4.1. Izgled softvera
 
-Softver će biti dizajniran s naglaskom na modernost i jednostavnost, pružajući intuitivno korisničko iskustvo koje je lako razumljivo i pristupačno svim korisnicima. Estetika će biti suvremena i čista, s minimalističkim pristupom koji omogućuje brzo i učinkovito kretanje kroz sustav, dizajn će biti univerzalan i privlačan za sve korisnike.
+NFZ-1: Sustav će omogućiti intuitivno korisničko iskustvo s naglaskom na modernost i jednostavnost.
 
 ### 4.2. Upotrebljivost softvera
 
-Softver je dizajniran s naglaskom na intuitivnost, omogućujući korisnicima da lako razumiju i koriste različite funkcionalnosti bez potrebe za opsežnim treningom ili uputama. Sučelje je pristupačno i jednostavno za korištenje, s jasno označenim gumbima, ikonama i izbornicima.
+NFZ-2: Sustav će omogućiti korisnicima da lako razumiju i koriste različite funkcionalnosti bez potrebe za opsežnim treningom ili uputama.
 
 ### 4.3. Performanse softvera
 
-Softver je optimiziran za brzo i učinkovito izvršavanje zadataka, smanjujući vrijeme čekanja i povećavajući produktivnost korisnika.
-Softver je pouzdan i konzistentan u svojim performansama, pružajući korisnicima pouzdane informacije i usluge bez prekida ili pogrešaka.
+NFZ-3: Sustav će omogućiti brzo i učinkovito izvršavanje zadataka, optimizirano za smanjenje vremena čekanja i povećanje produktivnosti korisnika.
 
 ### 4.5. Sigurnost i privatnost
 
-Sve informacije pohranjene u sustavu su sigurno zaštićene. Sustav slijedi odredbe GDPR-a. Sustav koristi napredne sigurnosne protokole za zaštitu podataka od neovlaštenog pristupa, izmjene ili brisanja. Sustav je dizajniran s poštovanjem privatnosti korisnika. Svi osobni podaci korisnika se prikupljaju, pohranjuju i koriste u skladu s relevantnim zakonima o zaštiti podataka. Korisnici imaju pravo na pristup svojim podacima, kao i na njihovo ispravljanje ili brisanje. 
+NFZ-5: Sustav će omogućiti sigurnu zaštitu svih informacija pohranjenih u sustavu, slijedeći odredbe GDPR-a.
 
 ## 5. Skice zaslona
 
