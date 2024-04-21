@@ -136,5 +136,8 @@ Klasa "Sustav" sadrži metode za pretraživanje i uvoženje podataka u Bazu poda
 Klasa “BazaPodataka” ima slične atribute kao klasa “Zaposlenik”, ali uključuje dodatne informacije specifične za bazu podataka poput bus-a, linija itd. Postoji veza između svih triju klasa koje omogućavaju prenos informacija između njih. Ova klasa predstavlja spremište podataka gdje se pohranjuju svi podaci.
 
 ## 2.3. Kompletan dijagram klasa
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/aeed8c004caa6e360f7e22ca4f8b52c54b106948/Documentation/DijagramKlasa.png)
+*11. Ukupni dijagram klasa*
+
 
 ## 2.4. Kompletan model podataka (ERA dijagram)
