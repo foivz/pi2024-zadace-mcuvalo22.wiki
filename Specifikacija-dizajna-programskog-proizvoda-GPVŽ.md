@@ -28,8 +28,8 @@ Preduvjet | Zaposlenik je prijavljen u aplikaciju
 Stanje sustava nakon uspješnog izvršenja | Informacije o vozilima, stanicama, linijama i voznim redovima uspješno su ažurirane u aplikaciji
 Iznimke | Greške u unosu podataka, tehničke poteškoće s aplikacijom
 Stanje sustava nakon pojave iznimke | Aplikacija prikazuje poruku o grešci i nudi mogućnosti za ispravak.
-Standardni proces | (1) Zaposlenik se prijavljuje u aplikaciju <br/> (2) Zaposlenik odabire opciju za definiranje vozila, stanica, linija ili voznih redova <br/> (3) Zaposlenik unosi ili ažurira informacije (4) <br/> Zaposlenik potvrđuje unesene promjene
-Alternativni procesi | Zaposlenik može prekinuti proces unosa ili ažuriranja u bilo kojem trenutku i nastaviti kasnije
+Standardni proces | (1) Zaposlenik se prijavljuje u aplikaciju <br/> (2) Zaposlenik odabire opciju za definiranje vozila, stanica, linija ili voznih redova <br/> (3) Zaposlenik unosi ili ažurira informacije <br/> (4) Zaposlenik potvrđuje unesene promjene <br/> (5) Aplikacija sprema promjene i ažurira bazu podataka
+Alternativni procesi | (3’) Ako zaposlenik napravi grešku prilikom unosa, može ispraviti informacije prije potvrde <br/> (4’) Ako zaposlenik nije siguran u unesene informacije, može odabrati opciju za spremanje kao skicu i nastaviti kasnije
 
 ### 2.1.2. Skice ekrana uključenih u - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
@@ -42,6 +42,19 @@ Alternativni procesi | Zaposlenik može prekinuti proces unosa ili ažuriranja u
 ## 2.2. Specifikacija slučaja korištenja <naziv UC2>
 
 ### 2.2.1. Detaljna specifikacija UC1
+
+Naziv | Opis
+------|--------- 
+Naziv | Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
+Kratki opis | Zaposlenici trebaju moći koristi aplikaciju za generiranje strukturiranog ispisa informacija o unesenim vozilima, autobusnim stanicama, autobusnim linijama i voznim redovima
+Sudionici | Zaposlenik (korisnik aplikacije)
+Okidači | Zaposlenik treba pregledati ili ispisati informacije o vozilima, stanicama, linijama ili voznim redovima.
+Preduvjet | Zaposlenik je prijavljen u aplikaciju i postoje unesene informacije o vozilima, stanicama, linijama ili voznim redovima.
+Stanje sustava nakon uspješnog izvršenja | Aplikacija prikazuje poruku o grešci i nudi mogućnosti za ispravak.
+Iznimke | Greške u generiranju ispisa, tehničke poteškoće s aplikacijom
+Stanje sustava nakon pojave iznimke | Aplikacija prikazuje poruku o grešci i nudi mogućnosti za ispravak.
+Standardni proces | (1) Zaposlenik se prijavljuje u aplikaciju <br/> (2) Zaposlenik odabire opciju za generiranje ispisa <br/> (3) Aplikacija prikuplja potrebne informacije iz baze podataka <br/> (4) Aplikacija generira strukturirani ispis informacija <br/> (5) Aplikacija prikazuje generirani ispis zaposleniku <br/> (6) Zaposlenik pregledava ispis i potvrđuje točnost informacija <br/> (7) Aplikacija sprema potvrdu zaposlenika i ažurira status ispisa
+Alternativni procesi | (3’) Ako aplikacija ne može prikupiti potrebne informacije, prikazuje poruku o grešci i nudi zaposleniku mogućnost ponovnog pokretanja procesa <br/> (4’) Ako generiranje ispisa ne uspije, aplikacija prikazuje poruku o grešci i nudi zaposleniku mogućnost ponovnog pokretanja procesa <br/> (6’) Ako zaposlenik identificira pogreške u ispisu, može inicirati proces ispravka podataka
 
 ### 2.2.2. Skice ekrana uključenih u UC1
 
