@@ -76,7 +76,6 @@ Na kraju procesa, sustav šalje poruku korisniku o uspješnosti ili neuspješnos
 ![Dijagram klasa UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/2e0fc5018c3aa0fca1e0744e6e7e47eddc9b01c5/Documentation/Dijagram%20klasa%20UC1.png)
 *8. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
 
-
 ## 2.2. Specifikacija slučaja korištenja <naziv UC2>
 
 ### 2.2.1. Detaljna specifikacija UC1
@@ -127,6 +126,14 @@ Dijagram aktivnosti prikazuje korisnika koji pristupa potprogramu i odabire poda
 
 ![Dijagram klasa UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/6f1e0b2386ab0bc41f8d93fce034ec9e923bd314/Documentation/Dijagram%20klasas%20UC2.png)
 *11. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
+
+Klasa “Zaposlenik” ima atribute kao što su ime, prezime, korisničko ime, lozinka i id zaposlenika. Također sadrži metode za ažuriranje podataka o autobusima, stanicama, voznim redovima i linijama. Ova klasa predstavlja korisnika sustava, u ovom slučaju zaposlenika koji koristi aplikaciju.
+
+Klasa “Potprogram za prikaz i ispis podataka” sadrži atribute koji se odnose na broj obrazaca, datum i vreme, id zaposlenika te boolean atribut za ispis podataka. Metoda unutar ove klase omogućava prikaz podataka o autobusu, liniji stanica te vozačima. Ova klasa predstavlja sučelje između korisnika i sustava.
+
+Klasa "Sustav" sadrži metode za pretraživanje i uvoženje podataka u Bazu podataka. Također sadrži metode za provjeru korisničkog imena i šifre te metodu za generiranje strukturiranog ispisa prikupljenih informacija.
+
+Klasa “BazaPodataka” ima slične atribute kao klasa “Zaposlenik”, ali uključuje dodatne informacije specifične za bazu podataka poput bus-a, linija itd. Postoji veza između svih triju klasa koje omogućavaju prenos informacija između njih. Ova klasa predstavlja spremište podataka gdje se pohranjuju svi podaci.
 
 ## 2.3. Kompletan dijagram klasa
 
