@@ -142,6 +142,6 @@ Klasa “BazaPodataka” ima slične atribute kao klasa “Zaposlenik”, ali uk
 
 ## 2.4. Kompletan model podataka (ERA dijagram)
 
-![Era model](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/bc1bcc2cc7ebcfd6421bc72cfa6a08be560c2421/Documentation/Era%20model.png)
+![Era model](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/bc1bcc2cc7ebcfd6421bc72cfa6a08be560c2421/Documentation/Era%20model.png) <br/>
 *14. Ukupni dijagram klasa*
 
