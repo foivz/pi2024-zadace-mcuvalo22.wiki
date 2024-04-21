@@ -21,15 +21,15 @@ Prijava u sustav (FZ-2) uključuje Registracija u sustav (FZ-1) te između imamo
 Naziv | Opis
 ------|--------- 
 Naziv | Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda
-Kratki opis | Proces u kojem se manipulira podacima o vozilima, lokacijama autobusnih stanica, rutama autobusnih linija i voznim redovima za optimalno funkcioniranje javnog prijevoza.
-Sudionici | Zaposlenici, Putnici
-Okidači | Potreba za organizacijom ili reorganizacijom mreže javnog prijevoza.
-Preduvjet | Postojanje flote vozila i infrastrukture za podršku operacijama javnog prijevoza.
-Stanje sustava nakon uspješnog izvršenja | Vozila su definirana; Autobusne stanice su locirane i opremljene; Autobusne linije su planirane; Vozni redovi su postavljeni i dostupni putnicima.
-Iznimke | Nepredviđeni događaji koji mogu utjecati na planiranu rutu ili vožnju poput vremenskih uvjeta ili nesreća.
-Stanje sustava nakon pojave iznimke | NRevizija i prilagodba planova ruta, voznih redova ili operacija vozila kako bi se odgovorilo na iznimke.
-Standardni proces | (1) Analiza potreba za transportom <br/> (2) Odabir vozila prema specifikacijama <br/> (3) Identifikacija lokacija autobusnih stanica <br/> (4) Planiranje ruta autobusnih linija <br/> (5) Izrada voznih redova <br/> (6) Komunikacija informacija putnicima <br/>
-Alternativni procesi | Prilagodbe u slučaju promjena u uvjetima prometa, dostupnosti vozila ili drugim nepredviđenim okolnostima.
+Kratki opis | Zaposlenici trebaju moći unijeti, ažurirati i izbrisati podatke o vozilima, lokacijama autobusnih stanica, rutama autobusnih linija i voznim redovima za optimalno funkcioniranje javnog prijevoza.
+Sudionici | Zaposlenik (korisnik aplikacije)
+Okidači | Zaposlenik treba ažurirati ili dodati nove informacije o vozilima, stanicama, linijama ili voznim redovima.
+Preduvjet | Zaposlenik je prijavljen u aplikaciju
+Stanje sustava nakon uspješnog izvršenja | Informacije o vozilima, stanicama, linijama i voznim redovima uspješno su ažurirane u aplikaciji
+Iznimke | Greške u unosu podataka, tehničke poteškoće s aplikacijom
+Stanje sustava nakon pojave iznimke | Aplikacija prikazuje poruku o grešci i nudi mogućnosti za ispravak.
+Standardni proces | (1) Zaposlenik se prijavljuje u aplikaciju <br/> (2) Zaposlenik odabire opciju za definiranje vozila, stanica, linija ili voznih redova <br/> (3) Zaposlenik unosi ili ažurira informacije (4) <br/> Zaposlenik potvrđuje unesene promjene
+Alternativni procesi | Zaposlenik može prekinuti proces unosa ili ažuriranja u bilo kojem trenutku i nastaviti kasnije
 
 ### 2.1.2. Skice ekrana uključenih u - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
