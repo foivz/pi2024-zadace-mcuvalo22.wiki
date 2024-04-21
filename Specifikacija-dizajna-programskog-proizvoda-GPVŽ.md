@@ -93,7 +93,7 @@ Alternativni procesi | (1) Kao i standardni proces <br/> (2’) Ako aplikacija n
 ### 2.2.2. Skice ekrana uključenih u - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
 ![skica ispis](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/40da5e8c112552e704b446847ac89c79f23f9474/Documentation/Frame%2013.png)
-*8. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
+*8. Primjer strukturiranog ispisa za Vozni red i odabranu liniju*
 
 
 ### 2.2.3. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
