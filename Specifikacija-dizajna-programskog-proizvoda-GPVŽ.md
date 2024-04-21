@@ -65,6 +65,12 @@ Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između *_Za
 ![Dijagram aktivnosti UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/ff54b66e2538ef040545be00068e28ff55a9fc9d/Documentation/Dijagram%20aktivnosti%20UC1.png)
 *7. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
 
+U ovom dijagramu aktivnosti, korisnik započinje proces otvaranjem izbornika aplikacije. Nakon toga, korisnik odabire opciju za manipulaciju podataka, što ga vodi do forme za unos podataka. Unos podataka je ključna aktivnost u ovom procesu. Nakon unosa, korisnik šalje formu s unesenim podacima.
+
+Sustav preuzima formu s unesenim podacima i provjerava ispravnost unesenih podataka. Ako podaci nisu ispravni, korisniku se prikazuje poruka o grešci, a ako su podaci ispravni, unose se u sustav i označavaju se kao ispravni.
+
+Na kraju procesa, sustav šalje poruku korisniku o uspješnosti ili neuspješnosti unosa. Ova poruka služi kao povratna informacija korisniku o rezultatu njegovih akcija unutar aplikacije.
+
 ### 2.1.5. Dijagram klasa - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ## 2.2. Specifikacija slučaja korištenja <naziv UC2>
