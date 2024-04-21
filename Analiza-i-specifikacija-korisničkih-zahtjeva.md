@@ -173,7 +173,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 
 6 | FZ-6
 -- | --
-Zahtjev | Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku za sve korisnike
+Zahtjev | Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku.
 Obrazloženje | Kako bi se olakšala kupnja karata i smanjila kašnjenja (vozači više ne prodaju karte), potrebno je omogućiti putnicima da samostalno kupuju karte na kioscima bez potrebe za interakcijom s osobljem. Za korištenje kioska nije potrebna autentifikacija. Korisnik može odabrati vrstu željene karte te putem POS uređaja istu platiti i primiti otisnutu kartu.
 Način provjere | Kupnja karte na kiosku treba rezultirati ispisom karte. U slučaju neuspješne transakcije, korisnik treba biti obaviješten o grešci.
 Prioritet [1-5] | 1
@@ -223,19 +223,20 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 
 U inicijalnoj verziji softvera bit će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje:
 
-* **FZ-1** - Sustav će omogućiti registraciju i prijavu u sustav za korisnike s ulogama _putnik_ i _zaposlenik_.
-* **FZ-2** - Sustav će omogućiti definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda za korisnike s ulogom _zaposlenik_.
-* **FZ-5** - Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku za sve korisnike.
-* **FZ-9** - Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
-* **FZ-10** - Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu za korisnike s ulogama  _zaposlenik_ i _putnik_.
+* **FZ-1** - Sustav će omogućiti registraciju u sustav.
+* **FZ-2** - Sustav će omogućiti prijavu u sustav.
+* **FZ-3** - Sustav će omogućiti definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda.
+* **FZ-6** - Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku.
+* **FZ-10** - Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
+* **FZ-11** - Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu.
 
 U budućim verzijama softvera bit će realizirani ostali zahtjevi:
 
-* **FZ-3** - Sustav će ispisati linije u dolasku i vremena čekanja istih na svakoj stanici.
-* **FZ-4** - Sustav će prikazati vozni red na stanici za sve linije koje staju na tu stanicu
-* **FZ-6** - Sustav će uputiti putnika najbržom linijom do odredišta, prikazati moguća presjedanja i najbliže stanice za željeno odredište.
-* **FZ-7** - Sustav će prikazati trenutnu lokaciju svakog autobusa za korisnike s ulogom _putnik_ i _zaposlenik_.
-* **FZ-8** - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove za korisnike s ulogom _zaposlenik_.
+* **FZ-4** - Sustav će ispisati linije u dolasku i vremena čekanja istih na svakoj stanici.
+* **FZ-5** - Sustav će prikazati vozni red na stanici za sve linije koje staju na tu stanicu
+* **FZ-7** - Sustav će uputiti putnika najbržom linijom do odredišta, prikazati moguća presjedanja i najbliže stanice za željeno odredište.
+* **FZ-8** - Sustav će prikazati trenutnu lokaciju svakog autobusa.
+* **FZ-9** - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove.
 
 ## 4. Nefunkcionalni zahtjevi
 
