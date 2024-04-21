@@ -73,6 +73,10 @@ Na kraju procesa, sustav šalje poruku korisniku o uspješnosti ili neuspješnos
 
 ### 2.1.5. Dijagram klasa - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
+![Dijagram klasa UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/2e0fc5018c3aa0fca1e0744e6e7e47eddc9b01c5/Documentation/Dijagram%20klasa%20UC1.png)
+*8. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda*
+
+
 ## 2.2. Specifikacija slučaja korištenja <naziv UC2>
 
 ### 2.2.1. Detaljna specifikacija UC1
