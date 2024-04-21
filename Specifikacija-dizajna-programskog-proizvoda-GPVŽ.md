@@ -14,17 +14,17 @@ U prikazanom dijagramu nalaze se svi prioritetni funkcionalni zahtjevi:
 
 Prijava u sustav (FZ-2) uključuje Registracija u sustav (FZ-1) te između imamo <<include>> vezu, što znači da korisnik mora biti registriran da bi se prijavio u sustav. Definiranje vožnji, autobusnih linija i voznog reda (FZ-3) je uključen u Prijavu u sustav (FZ-2), što znači da samo prijavljeni korisnik može manipulirati ovim podacima. Generiranje strukturiranog ispisa za unesena vozila, autobusne stanice, autobusne linije i vozne redove (FZ-9) je uključen u Definiranje vožnji, autobusnih linija i voznog reda (FZ-3) što znači da sustav koristi podatke definirane kroz FZ-3 za generiranje izvještaja.
 
-## 2.1. Specifikacija slučaja korištenja <naziv UC1>
+## 2.1. Specifikacija slučaja korištenja - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
-### 2.1.1. Detaljna specifikacija UC1
+### 2.1.1. Detaljna specifikacija - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
-### 2.1.2. Skice ekrana uključenih u UC1
+### 2.1.2. Skice ekrana uključenih u - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
-### 2.1.3. Dijagram slijeda UC1
+### 2.1.3. Dijagram slijeda - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
-### 2.1.4. Dijagram aktivnosti UC1
+### 2.1.4. Dijagram aktivnosti - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
-### 2.1.5. Dijagram klasa UC1
+### 2.1.5. Dijagram klasa - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ## 2.2. Specifikacija slučaja korištenja <naziv UC2>
 
