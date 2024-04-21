@@ -33,6 +33,18 @@ Alternativni procesi | (1-5) Kao i standardni proces
 
 ### 2.1.2. Skice ekrana uključenih u - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
+![Vozila](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%208.png)
+*2. Skica zaslona za upravljanje vozilima*
+
+![Stanice](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%209.png)
+*3. Skica zaslona za upravljanje stanicama*
+
+![Linije](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2010.png)
+*4. Skica zaslona za upravljanje autobusnim linijama*
+
+![Vozni red](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/master/Documentation/Frame%2011.png)
+*5. Skica zaslona za upravljanje voznim redovima*
+
 ### 2.1.3. Dijagram slijeda - Definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda (FZ-3)
 
 ![Dijagram slijeda UC1](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/287601b1c85aee454ab8885cd3619cd2788d349a/Documentation/Dijagram%20slijeda%20UC1.png)
