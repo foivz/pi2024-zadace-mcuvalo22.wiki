@@ -39,3 +39,33 @@
 4.4. [Sigurnost i privatnost](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Analiza-i-specifikacija-korisni%C4%8Dkih-zahtjeva#45-sigurnost-i-privatnost)
 
 # 5. [Skice zaslona](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Analiza-i-specifikacija-korisni%C4%8Dkih-zahtjeva#5-skice-zaslona)
+
+# 6. [Opis slučajeva korištenja](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#2-opis-slu%C4%8Dajeva-kori%C5%A1tenja)
+
+6.1. [Specifikacija slučaja korištenja](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#21-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-)
+
+6.1.1. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#211-detaljna-specifikacija-uc1)
+
+6.1.2. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#212-skice-ekrana-uklju%C4%8Denih-u-uc1)
+
+6.1.3. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#213-dijagram-slijeda-uc1)
+
+6.1.4. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#214-dijagram-aktivnosti-uc1)
+
+6.1.5. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#215-dijagram-klasa-uc1)
+
+6.2. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#22-specifikacija-slu%C4%8Daja-kori%C5%A1tenja-)
+
+6.2.1. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#221-detaljna-specifikacija-uc1)
+
+6.2.2. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#222-skice-ekrana-uklju%C4%8Denih-u-uc1)
+
+6.2.3. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#223-dijagram-slijeda-uc1)
+
+6.2.4. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#224-dijagram-aktivnosti-uc1)
+
+6.2.5. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#225-dijagram-klasa-uc1)
+
+6.3. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#23-kompletan-dijagram-klasa)
+
+6.4. [](https://github.com/foivz/pi2024-zadace-mcuvalo22/wiki/Specifikacija-dizajna-programskog-proizvoda-GPV%C5%BD#24-kompletan-model-podataka-era-dijagram)
