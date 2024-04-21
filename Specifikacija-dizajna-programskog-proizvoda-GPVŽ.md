@@ -96,13 +96,13 @@ Alternativni procesi | (1) Kao i standardni proces <br/> (2’) Ako aplikacija n
 ### 2.2.2. Skice ekrana uključenih u - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
 ![skica ispis](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/40da5e8c112552e704b446847ac89c79f23f9474/Documentation/Frame%2013.png)
-*8. Primjer strukturiranog ispisa za Vozni red i odabranu liniju*
+*9. Primjer strukturiranog ispisa za Vozni red i odabranu liniju*
 
 
 ### 2.2.3. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
 ![Dijagram slijeda UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/40da5e8c112552e704b446847ac89c79f23f9474/Documentation/Dijagram%20slijeda%20UC2.png)
-*9. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
+*10. Dijagram slijeda - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
 Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između *_Zaposlenika_*, *_Potprograma za prikaz i ispis podataka_*, *_Sustava_* i *_BazePodataka_*.
 
@@ -118,14 +118,14 @@ Na slici je prikazan sekvencijski dijagram koji opisuje interakciju između *_Za
 ### 2.2.4. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
 ![Dijagram aktivnosti UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/23c442489c40ef871e95ba80f50170a2fc5829f2/Documentation/Dijagram%20aktivnosti%20UC2.png)
-*10. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
+*11. Dijagram aktivnosti - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
 Dijagram aktivnosti prikazuje korisnika koji pristupa potprogramu i odabire podatke za ispis. Sustav povlači tražene podatke iz baze i prikazuje ih korisniku. Sustav provjerava jesu li podaci ispravni. Ako nisu, korisniku se omogućuje ispravak podataka putem otvorene forme. Ako jesu, datoteka se sprema za ispis. 
 
 ### 2.2.5. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove
 
 ![Dijagram klasa UC2](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/6f1e0b2386ab0bc41f8d93fce034ec9e923bd314/Documentation/Dijagram%20klasas%20UC2.png)
-*11. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
+*12. Dijagram klasa - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove*
 
 Klasa “Zaposlenik” ima atribute kao što su ime, prezime, korisničko ime, lozinka i id zaposlenika. Također sadrži metode za ažuriranje podataka o autobusima, stanicama, voznim redovima i linijama. Ova klasa predstavlja korisnika sustava, u ovom slučaju zaposlenika koji koristi aplikaciju.
 
@@ -137,7 +137,11 @@ Klasa “BazaPodataka” ima slične atribute kao klasa “Zaposlenik”, ali uk
 
 ## 2.3. Kompletan dijagram klasa
 ![Dijagram klasa](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/aeed8c004caa6e360f7e22ca4f8b52c54b106948/Documentation/DijagramKlasa.png)
-*11. Ukupni dijagram klasa*
+*13. Ukupni dijagram klasa*
 
 
 ## 2.4. Kompletan model podataka (ERA dijagram)
+
+![Era model](https://github.com/foivz/pi2024-zadace-mcuvalo22/blob/bc1bcc2cc7ebcfd6421bc72cfa6a08be560c2421/Documentation/Era%20model.png)
+*14. Ukupni dijagram klasa*
+
