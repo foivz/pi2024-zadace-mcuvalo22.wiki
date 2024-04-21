@@ -12,6 +12,8 @@ U prikazanom dijagramu nalaze se svi prioritetni funkcionalni zahtjevi:
 * **FZ-9** - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove.
 * **FZ-10** - Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
 
+Prijava u sustav (FZ-2) uključuje Registracija u sustav (FZ-1) te između imamo <<include>> vezu, što znači da korisnik mora biti registriran da bi se prijavio u sustav. Definiranje vožnji, autobusnih linija i voznog reda (FZ-3) je uključen u Prijavu u sustav (FZ-2), što znači da samo prijavljeni korisnik može manipulirati ovim podacima. Generiranje strukturiranog ispisa za unesena vozila, autobusne stanice, autobusne linije i vozne redove (FZ-9) je uključen u Definiranje vožnji, autobusnih linija i voznog reda (FZ-3) što znači da sustav koristi podatke definirane kroz FZ-3 za generiranje izvještaja.
+
 ## 2.1. Specifikacija slučaja korištenja <naziv UC1>
 
 ### 2.1.1. Detaljna specifikacija UC1
