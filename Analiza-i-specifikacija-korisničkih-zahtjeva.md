@@ -200,7 +200,7 @@ Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim 
 Zahtjev | Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove.
 Obrazloženje | Za učinkovito upravljanje sustavom _zaposlenik_ za potrebe sastanka ima fizičku kopiju zapisa iz sustava o dostupnim vozilima, definiranim stanicama, autobusnim linijama i voznim redovima.
 Način provjere | Strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove treba biti točan i vidljiv unutar sustava. Provjerit će se točnost generiranog ispisa.
-Prioritet [1-5] | 3
+Prioritet [1-5] | 1
 Izvor/Porijeklo | Dokument "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika"
 
 10 | FZ-10
@@ -227,8 +227,8 @@ U inicijalnoj verziji softvera bit će realizirani samo zahtjevi sa najvećim pr
 * **FZ-2** - Sustav će omogućiti prijavu u sustav.
 * **FZ-3** - Sustav će omogućiti definiranje vozila, autobusnih stanica, autobusnih linija i voznog reda.
 * **FZ-6** - Sustav će omogućiti kupnju i ispis vozne karte na samoposlužnom kiosku.
+* **FZ-9** - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove.
 * **FZ-10** - Sustav će komunicirati s uređajima za odobravanje karata postavljenim unutar vozila.
-* **FZ-11** - Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu.
 
 U budućim verzijama softvera bit će realizirani ostali zahtjevi:
 
@@ -236,7 +236,7 @@ U budućim verzijama softvera bit će realizirani ostali zahtjevi:
 * **FZ-5** - Sustav će prikazati vozni red na stanici za sve linije koje staju na tu stanicu
 * **FZ-7** - Sustav će uputiti putnika najbržom linijom do odredišta, prikazati moguća presjedanja i najbliže stanice za željeno odredište.
 * **FZ-8** - Sustav će prikazati trenutnu lokaciju svakog autobusa.
-* **FZ-9** - Sustav će generirati strukturirani ispis za unesena vozila, autobusne stanice, autobusne linije i vozne redove.
+* **FZ-11** - Sustav će u svakom trenutku prikazati točan broj putnika u svakom vozilu.
 
 ## 4. Nefunkcionalni zahtjevi
 
